@@ -1,0 +1,118 @@
+{
+  "mujoco_version": "4.0.1",
+  "world": "D:\\Job\\Project_persional\\Mujoco\\Program\\Simulation\\MuJoCo\\models\\world_torque_1ms.xml",
+  "robot": "D:\\Job\\Project_persional\\Mujoco\\Program\\Simulation\\MuJoCo\\models\\robot_torque.xml",
+  "isolated_effective_inertia_kg_m2": 0.0006027668684463835,
+  "model": "FL hub and eight passive rollers; chassis fixed; no contacts; original gravity and integration options",
+  "pid": "Production PIDController C++ linked through C ABI; first encoder sample primes; no ROS transport jitter",
+  "artificial_actuator_delay_samples": 1,
+  "setpoint_rad_s": 3.0,
+  "pid_dt_s": 0.005,
+  "physics_dt_s": 0.001,
+  "encoder_and_pid_timing": "ideal simulated timestamps; watchdog and wall-clock encoder age not simulated",
+  "torque_limit_nm": 0.2,
+  "cases": {
+    "G02": {
+      "mean_speed_rad_s": 2.9999869157682166,
+      "rmse_rad_s": 2.3004038568977912e-05,
+      "mean_error_rad_s": 1.3084231783145617e-05,
+      "std_rad_s": 1.8920588498457053e-05,
+      "overshoot_percent_full_run": 0.0,
+      "settling_time_s_2pct_through_end": 0.11400000000000009,
+      "saturated_fraction_pid_updates": 0.0,
+      "fft_peak_hz_last_half": 0.19996000799833355,
+      "metric_window_s": [
+        5.000000000000004,
+        9.999999999999897
+      ],
+      "kp": 0.02,
+      "ki": 0.025,
+      "kd": 0.0
+    },
+    "G04": {
+      "mean_speed_rad_s": 2.999332581996048,
+      "rmse_rad_s": 0.0008665181632577213,
+      "mean_error_rad_s": 0.0006674180039519127,
+      "std_rad_s": 0.0005526363499231473,
+      "overshoot_percent_full_run": 2.1049936466783103,
+      "settling_time_s_2pct_through_end": 0.04100000000000003,
+      "saturated_fraction_pid_updates": 0.0,
+      "fft_peak_hz_last_half": 0.19996000799833355,
+      "metric_window_s": [
+        5.000000000000004,
+        9.999999999999897
+      ],
+      "kp": 0.04,
+      "ki": 0.025,
+      "kd": 0.0
+    },
+    "G05": {
+      "mean_speed_rad_s": 2.9999662310708533,
+      "rmse_rad_s": 5.350167226169125e-05,
+      "mean_error_rad_s": 3.376892914649044e-05,
+      "std_rad_s": 4.1498052473540624e-05,
+      "overshoot_percent_full_run": 13.528492501365896,
+      "settling_time_s_2pct_through_end": 0.060000000000000046,
+      "saturated_fraction_pid_updates": 0.0,
+      "fft_peak_hz_last_half": 0.19996000799833355,
+      "metric_window_s": [
+        5.000000000000004,
+        9.999999999999897
+      ],
+      "kp": 0.05,
+      "ki": 0.05,
+      "kd": 0.0
+    },
+    "G075": {
+      "mean_speed_rad_s": 2.999554050565792,
+      "rmse_rad_s": 0.0005945221860345504,
+      "mean_error_rad_s": 0.0004459494342080268,
+      "std_rad_s": 0.00039317392057058084,
+      "overshoot_percent_full_run": 36.5638218314704,
+      "settling_time_s_2pct_through_end": 0.08800000000000006,
+      "saturated_fraction_pid_updates": 0.001,
+      "fft_peak_hz_last_half": 0.19996000799833355,
+      "metric_window_s": [
+        5.000000000000004,
+        9.999999999999897
+      ],
+      "kp": 0.075,
+      "ki": 0.05,
+      "kd": 0.0
+    },
+    "G10": {
+      "mean_speed_rad_s": 2.9990469638541697,
+      "rmse_rad_s": 0.0011542044223849521,
+      "mean_error_rad_s": 0.0009530361458302467,
+      "std_rad_s": 0.000651083676184567,
+      "overshoot_percent_full_run": 45.844442400938746,
+      "settling_time_s_2pct_through_end": 0.20600000000000016,
+      "saturated_fraction_pid_updates": 0.001,
+      "fft_peak_hz_last_half": 0.19996000799833355,
+      "metric_window_s": [
+        5.000000000000004,
+        9.999999999999897
+      ],
+      "kp": 0.1,
+      "ki": 0.05,
+      "kd": 0.0
+    },
+    "G15": {
+      "mean_speed_rad_s": 2.975813984283341,
+      "rmse_rad_s": 1.2406527867476416,
+      "mean_error_rad_s": 0.024186015716658793,
+      "std_rad_s": 1.240417016131447,
+      "overshoot_percent_full_run": 63.64591065273093,
+      "settling_time_s_2pct_through_end": null,
+      "saturated_fraction_pid_updates": 0.667,
+      "fft_peak_hz_last_half": 33.3933213357217,
+      "metric_window_s": [
+        5.000000000000004,
+        9.999999999999897
+      ],
+      "kp": 0.15,
+      "ki": 0.05,
+      "kd": 0.0
+    }
+  }
+}

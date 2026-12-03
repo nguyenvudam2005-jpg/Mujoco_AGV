@@ -1,0 +1,78 @@
+{
+  "mujoco_version": "4.0.1",
+  "world": "D:\\Job\\Project_persional\\Mujoco\\Program\\Simulation\\MuJoCo\\models\\world_torque.xml",
+  "robot": "D:\\Job\\Project_persional\\Mujoco\\Program\\Simulation\\MuJoCo\\models\\robot_torque.xml",
+  "isolated_effective_inertia_kg_m2": 0.0006027668684463835,
+  "model": "FL hub and eight passive rollers; chassis fixed; no contacts; original gravity and integration options",
+  "pid": "Production PIDController C++ linked through C ABI; first encoder sample primes; no ROS transport delay",
+  "setpoint_rad_s": 3.0,
+  "pid_dt_s": 0.01,
+  "physics_dt_s": 0.002,
+  "torque_limit_nm": 0.2,
+  "cases": {
+    "P1": {
+      "mean_speed_rad_s": 2.941176470588235,
+      "rmse_rad_s": 0.05882352941176583,
+      "std_rad_s": 8.881784197001252e-16,
+      "overshoot_percent_full_run": 0.0,
+      "settling_time_s_2pct_through_end": 0.10800000000000008,
+      "saturated_fraction_pid_updates": 0.0,
+      "fft_peak_hz_last_half": null,
+      "metric_window_s": [
+        5.001999999999671,
+        10.000000000000009
+      ],
+      "kp": 0.05,
+      "ki": 0.0,
+      "kd": 0.0
+    },
+    "P2": {
+      "mean_speed_rad_s": 2.97029702970297,
+      "rmse_rad_s": 0.029702970297030173,
+      "std_rad_s": 0.0,
+      "overshoot_percent_full_run": 9.471045221832552,
+      "settling_time_s_2pct_through_end": 0.07200000000000005,
+      "saturated_fraction_pid_updates": 0.001,
+      "fft_peak_hz_last_half": null,
+      "metric_window_s": [
+        5.001999999999671,
+        10.000000000000009
+      ],
+      "kp": 0.1,
+      "ki": 0.0,
+      "kd": 0.0
+    },
+    "P3": {
+      "mean_speed_rad_s": 2.6716220426205624,
+      "rmse_rad_s": 1.0345962575143621,
+      "std_rad_s": 0.9811000627713937,
+      "overshoot_percent_full_run": 48.055419133462586,
+      "settling_time_s_2pct_through_end": null,
+      "saturated_fraction_pid_updates": 0.7,
+      "fft_peak_hz_last_half": 50.00000000000551,
+      "metric_window_s": [
+        5.001999999999671,
+        10.000000000000009
+      ],
+      "kp": 0.15,
+      "ki": 0.0,
+      "kd": 0.0
+    },
+    "PI": {
+      "mean_speed_rad_s": 2.01223967347679,
+      "rmse_rad_s": 1.3973047413055417,
+      "std_rad_s": 0.9883269081744703,
+      "overshoot_percent_full_run": 48.760964213308355,
+      "settling_time_s_2pct_through_end": null,
+      "saturated_fraction_pid_updates": 0.707,
+      "fft_peak_hz_last_half": 50.00000000000551,
+      "metric_window_s": [
+        5.001999999999671,
+        10.000000000000009
+      ],
+      "kp": 0.15,
+      "ki": 0.05,
+      "kd": 0.0
+    }
+  }
+}

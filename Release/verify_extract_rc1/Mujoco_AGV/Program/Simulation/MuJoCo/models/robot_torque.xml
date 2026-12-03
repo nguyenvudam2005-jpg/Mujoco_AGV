@@ -1,0 +1,270 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+    <!-- CAD: Robot AGV.stp (Inventor AP214). Frame upper footprint 520 x 394 mm in CAD; adapted to 420 x 394 mm per user. X coordinates of member centers scaled by 420/520; 12 mm tube cross sections preserved. Wheel nominal radius 50 mm. Geometry, motor limits, mass/inertia, roller contact are prototype assumptions, not certified CAD properties. -->
+    <!-- CAD Y is vertical. ROS +X chosen toward camera side (CAD -X), +Y toward CAD +Z. Front direction is a modeling convention. Wheelbase adapted from CAD motor/shaft center spacing 409 mm to 330.346 mm; wheel track approximately 339.90 mm. No claims of dynamic validation. -->
+    <!-- STEP body mesh is visual only; existing primitive geoms retain collision. CAD X scaled 420/520. -->
+    <asset>
+        <mesh name="cad_body_0" file="../meshes/cad_body_0.stl" />
+        <mesh name="cad_body_1" file="../meshes/cad_body_1.stl" />
+        <mesh name="cad_body_2" file="../meshes/cad_body_2.stl" />
+        <mesh name="cad_body_3" file="../meshes/cad_body_3.stl" />
+    </asset>
+    <worldbody>
+        <body name="base_link" pos="0 0 0.052">
+            <freejoint name="base_free" />
+            <geom name="cad_body_visual_0" type="mesh" mesh="cad_body_0" rgba="0.62 0.67 0.72 1" contype="0" conaffinity="0" mass="0" />
+            <geom name="cad_body_visual_1" type="mesh" mesh="cad_body_1" rgba="0.62 0.67 0.72 1" contype="0" conaffinity="0" mass="0" />
+            <geom name="cad_body_visual_2" type="mesh" mesh="cad_body_2" rgba="0.62 0.67 0.72 1" contype="0" conaffinity="0" mass="0" />
+            <geom name="cad_body_visual_3" type="mesh" mesh="cad_body_3" rgba="0.62 0.67 0.72 1" contype="0" conaffinity="0" mass="0" />
+            <inertial pos="0 0 0.055" mass="5" diaginertia="0.09 0.10 0.15" />
+            <geom name="frame_01" type="box" pos="0.204 0 0.0285" size="0.006 0.125 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_02" type="box" pos="-0 0.131 0.0285" size="0.21 0.006 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_03" type="box" pos="-0.204 0 0.0285" size="0.006 0.125 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_04" type="box" pos="-0 -0.131 0.0285" size="0.21 0.006 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_05" type="box" pos="-0.156692 0 0.0285" size="0.006 0.125 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_06" type="box" pos="-0.179308 0 0.0285" size="0.006 0.125 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_07" type="box" pos="0.145385 0 0.0285" size="0.006 0.125 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_08" type="box" pos="0.179308 0 0.0285" size="0.006 0.125 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_09" type="box" pos="0.162346 0.118 0.0285" size="0.011308 0.006 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_10" type="box" pos="0.168808 0 0.0285" size="0.006 0.112 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_11" type="box" pos="0.162346 -0.118 0.0285" size="0.011308 0.006 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_12" type="box" pos="0.155885 0 0.0285" size="0.006 0.112 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_13" type="box" pos="0.1155 0.167 0.0285" size="0.006 0.03 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_14" type="box" pos="-0.122769 0.167 0.0285" size="0.006 0.03 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_15" type="box" pos="0.1155 -0.167 0.0285" size="0.006 0.03 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_16" type="box" pos="-0.122769 -0.167 0.0285" size="0.006 0.03 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_17" type="box" pos="-0.003635 0.191 0.0285" size="0.114288 0.006 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_18" type="box" pos="-0.003635 -0.191 0.0285" size="0.114288 0.006 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_19" type="box" pos="-0.082385 0 0.0285" size="0.006 0.125 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_20" type="box" pos="0.071077 0 0.0285" size="0.006 0.125 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_21" type="box" pos="0.1155 -0.191 0.0545" size="0.006 0.006 0.02" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_22" type="box" pos="-0.122769 -0.191 0.0545" size="0.006 0.006 0.02" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_23" type="box" pos="-0.204 -0.131 0.0545" size="0.006 0.006 0.02" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_24" type="box" pos="-0.204 0.131 0.0545" size="0.006 0.006 0.02" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_25" type="box" pos="0.1155 0.191 0.0545" size="0.006 0.006 0.02" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_26" type="box" pos="-0.122769 0.191 0.0545" size="0.006 0.006 0.02" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_27" type="box" pos="0.204 -0.131 0.0545" size="0.006 0.006 0.02" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_28" type="box" pos="0.204 0.131 0.0545" size="0.006 0.006 0.02" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_29" type="box" pos="-0.204 0 0.0805" size="0.006 0.15 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_30" type="box" pos="0.204 0 0.0805" size="0.006 0.15 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_31" type="box" pos="-0.003635 -0.191 0.0805" size="0.161538 0.006 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_32" type="box" pos="-0.003635 0.191 0.0805" size="0.161538 0.006 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_33" type="box" pos="-0.005654 -0.006 0.0285" size="0.071885 0.006 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_34" type="box" pos="-0 0.131 0.0805" size="0.200308 0.006 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_35" type="box" pos="-0 -0.131 0.0805" size="0.200308 0.006 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_36" type="box" pos="0.1155 0.131 0.0545" size="0.006 0.006 0.02" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_37" type="box" pos="-0.122769 0.131 0.0545" size="0.006 0.006 0.02" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_38" type="box" pos="0.1155 -0.131 0.0545" size="0.006 0.006 0.02" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_39" type="box" pos="-0.122769 -0.131 0.0545" size="0.006 0.006 0.02" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_40" type="box" pos="0.1155 0.161 0.0805" size="0.006 0.024 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_41" type="box" pos="-0.122769 -0.161 0.0805" size="0.006 0.024 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_42" type="box" pos="0.1155 -0.161 0.0805" size="0.006 0.024 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_43" type="box" pos="-0.122769 0.161 0.0805" size="0.006 0.024 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_44" type="box" pos="0.080769 0 0.0805" size="0.006 0.125 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_45" type="box" pos="0.171231 0 0.0805" size="0.006 0.125 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_46" type="box" pos="0.046846 0 0.0805" size="0.006 0.125 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_47" type="box" pos="-0.043615 0 0.0805" size="0.006 0.125 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_48" type="box" pos="-0.077538 0 0.0805" size="0.006 0.125 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_49" type="box" pos="-0.168 0 0.0805" size="0.006 0.125 0.006" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_50" type="box" pos="-0.043615 0.068 0.119" size="0.006 0.006 0.0325" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_51" type="box" pos="-0.043615 -0.044 0.119" size="0.006 0.006 0.0325" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_52" type="box" pos="0.046846 0.068 0.119" size="0.006 0.006 0.0325" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="frame_53" type="box" pos="0.046846 -0.044 0.119" size="0.006 0.006 0.0325" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="upper_chamfer_0" type="box" pos="0.183 0.1705 0.0805" size="0.029347 0.006 0.006" euler="0 0 2.368242" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="upper_chamfer_1" type="box" pos="0.183 -0.1705 0.0805" size="0.029347 0.006 0.006" euler="0 0 -2.368242" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="upper_chamfer_2" type="box" pos="-0.183 0.1705 0.0805" size="0.029347 0.006 0.006" euler="0 0 0.773351" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="upper_chamfer_3" type="box" pos="-0.183 -0.1705 0.0805" size="0.029347 0.006 0.006" euler="0 0 -0.773351" rgba="0 0 0 0" contype="2" conaffinity="1" />
+            <geom name="accessory_143" type="box" pos="0.126 0 0.0915" size="0.046038 0.065 0.001" rgba="0 0 0 0" contype="0" conaffinity="0" mass="0" />
+            <geom name="accessory_148" type="box" pos="0.008683 -0.03 0.04" size="0.096923 0.15 0.0015" rgba="0 0 0 0" contype="0" conaffinity="0" mass="0" />
+            <geom name="accessory_159" type="box" pos="-0.120572 0 0.0915" size="0.056538 0.12 0.001" rgba="0 0 0 0" contype="0" conaffinity="0" mass="0" />
+            <geom name="accessory_160" type="box" pos="-0.121796 0.03755 0.096875" size="0.050186 0.08245 0.004375" rgba="0 0 0 0" contype="0" conaffinity="0" mass="0" />
+            <geom name="accessory_161" type="box" pos="-0.128645 -0.08761 0.10905" size="0.040389 0.04012 0.02015" rgba="0 0 0 0" contype="0" conaffinity="0" mass="0" />
+            <geom name="accessory_162" type="box" pos="0.131654 -0.0109 0.115235" size="0.016154 0.09 0.023525" rgba="0 0 0 0" contype="0" conaffinity="0" mass="0" />
+            <geom name="accessory_171" type="box" pos="0.000888 0.01205 0.154" size="0.066433 0.0732 0.0015" rgba="0 0 0 0" contype="0" conaffinity="0" mass="0" />
+            <geom name="accessory_173" type="box" pos="-0.042666 0.014255 0.15908" size="0.014139 0.029005 0.00622" rgba="0 0 0 0" contype="0" conaffinity="0" mass="0" />
+            <geom name="lidar_visual" type="cylinder" pos="0 0.014 0.183" size="0.040 0.020" rgba="0 0 0 0" contype="0" conaffinity="0" mass="0" />
+            <site name="imu_site" pos="0 0 0.055" size="0.008" rgba="0 0.7 0.3 1" />
+            <!-- ASSUMED mounting reference sites, in metres relative to base_link.
+                 Coloured spheres mark locations only; they do not simulate sensors or collisions.
+                 For camera and ultrasonic sites, local +Z points outwards along the viewing axis.
+                 The lidar site is at the top centre of the existing approximate lidar visual.
+                 Confirm mounting coordinates, height and orientation against the physical design. -->
+            <site name="lidar_mount" type="sphere" pos="0 0.014 0.203" size="0.009" rgba="1 0.55 0 1" />
+            <site name="camera_mount" type="sphere" pos="0.216 0 0.12" zaxis="1 0 0" size="0.008" rgba="0.1 0.45 1 1" />
+            <site name="ultrasonic_front_mount" type="sphere" pos="0.216 0 0.08" zaxis="1 0 0" size="0.008" rgba="1 0.1 0.1 1" />
+            <site name="ultrasonic_rear_mount" type="sphere" pos="-0.216 0 0.08" zaxis="-1 0 0" size="0.008" rgba="1 0.1 0.1 1" />
+            <site name="ultrasonic_left_mount" type="sphere" pos="0 0.203 0.08" zaxis="0 1 0" size="0.008" rgba="1 0.1 0.1 1" />
+            <site name="ultrasonic_right_mount" type="sphere" pos="0 -0.203 0.08" zaxis="0 -1 0" size="0.008" rgba="1 0.1 0.1 1" />
+            <!-- Wheel model: 8 passive ellipsoid rollers per wheel, 45-degree alternating handedness, nominal outer radius 0.050 m. Prototype roller geometry/damping and contact not extracted from CAD. -->
+            <geom name="motor_housing_fl" type="cylinder" pos="0.162346 0.095955 0" size="0.0195 0.063" zaxis="0 1 0" rgba="0.18 0.21 0.25 1" contype="0" conaffinity="0" mass="0" />
+            <body name="wheel_fl" pos="0.162346 0.169955 0">
+                <joint name="wheel_fl_joint" type="hinge" axis="0 1 0" damping="0.001" armature="0.00005" />
+                <geom name="hub_fl" type="cylinder" size="0.033 0.024" zaxis="0 1 0" mass="0.22" rgba="0.17 0.19 0.22 1" contype="0" conaffinity="0" />
+                <body name="roller_fl_0" pos="0.038 0 0">
+                    <joint name="roller_fl_0_joint" type="hinge" axis="-0 -0.707107 0.707107" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_fl_0_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0 -0.707107 0.707107" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_fl_1" pos="0.02687 0 0.02687">
+                    <joint name="roller_fl_1_joint" type="hinge" axis="-0.5 -0.707107 0.5" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_fl_1_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0.5 -0.707107 0.5" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_fl_2" pos="0 0 0.038">
+                    <joint name="roller_fl_2_joint" type="hinge" axis="-0.707107 -0.707107 0" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_fl_2_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0.707107 -0.707107 0" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_fl_3" pos="-0.02687 0 0.02687">
+                    <joint name="roller_fl_3_joint" type="hinge" axis="-0.5 -0.707107 -0.5" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_fl_3_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0.5 -0.707107 -0.5" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_fl_4" pos="-0.038 0 0">
+                    <joint name="roller_fl_4_joint" type="hinge" axis="-0 -0.707107 -0.707107" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_fl_4_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0 -0.707107 -0.707107" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_fl_5" pos="-0.02687 0 -0.02687">
+                    <joint name="roller_fl_5_joint" type="hinge" axis="0.5 -0.707107 -0.5" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_fl_5_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="0.5 -0.707107 -0.5" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_fl_6" pos="-0 0 -0.038">
+                    <joint name="roller_fl_6_joint" type="hinge" axis="0.707107 -0.707107 -0" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_fl_6_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="0.707107 -0.707107 -0" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_fl_7" pos="0.02687 0 -0.02687">
+                    <joint name="roller_fl_7_joint" type="hinge" axis="0.5 -0.707107 0.5" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_fl_7_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="0.5 -0.707107 0.5" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+            </body>
+            <geom name="motor_housing_fr" type="cylinder" pos="0.162346 -0.095945 0" size="0.0195 0.063" zaxis="0 1 0" rgba="0.18 0.21 0.25 1" contype="0" conaffinity="0" mass="0" />
+            <body name="wheel_fr" pos="0.162346 -0.169945 0">
+                <joint name="wheel_fr_joint" type="hinge" axis="0 1 0" damping="0.001" armature="0.00005" />
+                <geom name="hub_fr" type="cylinder" size="0.033 0.024" zaxis="0 1 0" mass="0.22" rgba="0.17 0.19 0.22 1" contype="0" conaffinity="0" />
+                <body name="roller_fr_0" pos="0.038 0 0">
+                    <joint name="roller_fr_0_joint" type="hinge" axis="-0 0.707107 0.707107" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_fr_0_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0 0.707107 0.707107" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_fr_1" pos="0.02687 0 0.02687">
+                    <joint name="roller_fr_1_joint" type="hinge" axis="-0.5 0.707107 0.5" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_fr_1_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0.5 0.707107 0.5" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_fr_2" pos="0 0 0.038">
+                    <joint name="roller_fr_2_joint" type="hinge" axis="-0.707107 0.707107 0" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_fr_2_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0.707107 0.707107 0" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_fr_3" pos="-0.02687 0 0.02687">
+                    <joint name="roller_fr_3_joint" type="hinge" axis="-0.5 0.707107 -0.5" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_fr_3_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0.5 0.707107 -0.5" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_fr_4" pos="-0.038 0 0">
+                    <joint name="roller_fr_4_joint" type="hinge" axis="-0 0.707107 -0.707107" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_fr_4_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0 0.707107 -0.707107" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_fr_5" pos="-0.02687 0 -0.02687">
+                    <joint name="roller_fr_5_joint" type="hinge" axis="0.5 0.707107 -0.5" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_fr_5_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="0.5 0.707107 -0.5" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_fr_6" pos="-0 0 -0.038">
+                    <joint name="roller_fr_6_joint" type="hinge" axis="0.707107 0.707107 -0" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_fr_6_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="0.707107 0.707107 -0" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_fr_7" pos="0.02687 0 -0.02687">
+                    <joint name="roller_fr_7_joint" type="hinge" axis="0.5 0.707107 0.5" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_fr_7_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="0.5 0.707107 0.5" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+            </body>
+            <geom name="motor_housing_rl" type="cylinder" pos="-0.168 0.095955 0" size="0.0195 0.063" zaxis="0 1 0" rgba="0.18 0.21 0.25 1" contype="0" conaffinity="0" mass="0" />
+            <body name="wheel_rl" pos="-0.168 0.169955 0">
+                <joint name="wheel_rl_joint" type="hinge" axis="0 1 0" damping="0.001" armature="0.00005" />
+                <geom name="hub_rl" type="cylinder" size="0.033 0.024" zaxis="0 1 0" mass="0.22" rgba="0.17 0.19 0.22 1" contype="0" conaffinity="0" />
+                <body name="roller_rl_0" pos="0.038 0 0">
+                    <joint name="roller_rl_0_joint" type="hinge" axis="-0 0.707107 0.707107" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_rl_0_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0 0.707107 0.707107" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_rl_1" pos="0.02687 0 0.02687">
+                    <joint name="roller_rl_1_joint" type="hinge" axis="-0.5 0.707107 0.5" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_rl_1_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0.5 0.707107 0.5" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_rl_2" pos="0 0 0.038">
+                    <joint name="roller_rl_2_joint" type="hinge" axis="-0.707107 0.707107 0" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_rl_2_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0.707107 0.707107 0" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_rl_3" pos="-0.02687 0 0.02687">
+                    <joint name="roller_rl_3_joint" type="hinge" axis="-0.5 0.707107 -0.5" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_rl_3_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0.5 0.707107 -0.5" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_rl_4" pos="-0.038 0 0">
+                    <joint name="roller_rl_4_joint" type="hinge" axis="-0 0.707107 -0.707107" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_rl_4_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0 0.707107 -0.707107" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_rl_5" pos="-0.02687 0 -0.02687">
+                    <joint name="roller_rl_5_joint" type="hinge" axis="0.5 0.707107 -0.5" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_rl_5_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="0.5 0.707107 -0.5" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_rl_6" pos="-0 0 -0.038">
+                    <joint name="roller_rl_6_joint" type="hinge" axis="0.707107 0.707107 -0" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_rl_6_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="0.707107 0.707107 -0" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_rl_7" pos="0.02687 0 -0.02687">
+                    <joint name="roller_rl_7_joint" type="hinge" axis="0.5 0.707107 0.5" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_rl_7_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="0.5 0.707107 0.5" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+            </body>
+            <geom name="motor_housing_rr" type="cylinder" pos="-0.168 -0.095945 0" size="0.0195 0.063" zaxis="0 1 0" rgba="0.18 0.21 0.25 1" contype="0" conaffinity="0" mass="0" />
+            <body name="wheel_rr" pos="-0.168 -0.169945 0">
+                <joint name="wheel_rr_joint" type="hinge" axis="0 1 0" damping="0.001" armature="0.00005" />
+                <geom name="hub_rr" type="cylinder" size="0.033 0.024" zaxis="0 1 0" mass="0.22" rgba="0.17 0.19 0.22 1" contype="0" conaffinity="0" />
+                <body name="roller_rr_0" pos="0.038 0 0">
+                    <joint name="roller_rr_0_joint" type="hinge" axis="-0 -0.707107 0.707107" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_rr_0_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0 -0.707107 0.707107" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_rr_1" pos="0.02687 0 0.02687">
+                    <joint name="roller_rr_1_joint" type="hinge" axis="-0.5 -0.707107 0.5" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_rr_1_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0.5 -0.707107 0.5" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_rr_2" pos="0 0 0.038">
+                    <joint name="roller_rr_2_joint" type="hinge" axis="-0.707107 -0.707107 0" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_rr_2_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0.707107 -0.707107 0" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_rr_3" pos="-0.02687 0 0.02687">
+                    <joint name="roller_rr_3_joint" type="hinge" axis="-0.5 -0.707107 -0.5" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_rr_3_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0.5 -0.707107 -0.5" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_rr_4" pos="-0.038 0 0">
+                    <joint name="roller_rr_4_joint" type="hinge" axis="-0 -0.707107 -0.707107" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_rr_4_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="-0 -0.707107 -0.707107" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_rr_5" pos="-0.02687 0 -0.02687">
+                    <joint name="roller_rr_5_joint" type="hinge" axis="0.5 -0.707107 -0.5" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_rr_5_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="0.5 -0.707107 -0.5" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_rr_6" pos="-0 0 -0.038">
+                    <joint name="roller_rr_6_joint" type="hinge" axis="0.707107 -0.707107 -0" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_rr_6_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="0.707107 -0.707107 -0" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+                <body name="roller_rr_7" pos="0.02687 0 -0.02687">
+                    <joint name="roller_rr_7_joint" type="hinge" axis="0.5 -0.707107 0.5" damping="0.00002" armature="0.000001" />
+                    <geom name="roller_rr_7_geom" type="ellipsoid" size="0.012 0.012 0.028" zaxis="0.5 -0.707107 0.5" mass="0.035" rgba="0.09 0.10 0.12 1" contype="2" conaffinity="1" friction="0.8 0.005 0.0001" condim="3" />
+                </body>
+            </body>
+        </body>
+    </worldbody>
+    <actuator>
+        <!-- Torque-only test variant: gear=1, ctrl and joint torque in N m; +/-1 N m is an ASSUMED simulation limit, not a real motor rating. Keep in sync with robot.xml. -->
+        <motor name="motor_fl" joint="wheel_fl_joint" gear="1" ctrllimited="true" ctrlrange="-1 1" forcelimited="true" forcerange="-1 1" />
+        <motor name="motor_fr" joint="wheel_fr_joint" gear="1" ctrllimited="true" ctrlrange="-1 1" forcelimited="true" forcerange="-1 1" />
+        <motor name="motor_rl" joint="wheel_rl_joint" gear="1" ctrllimited="true" ctrlrange="-1 1" forcelimited="true" forcerange="-1 1" />
+        <motor name="motor_rr" joint="wheel_rr_joint" gear="1" ctrllimited="true" ctrlrange="-1 1" forcelimited="true" forcerange="-1 1" />
+    </actuator>
+    <sensor>
+        <jointpos name="wheel_fl_position" joint="wheel_fl_joint" />
+        <jointvel name="wheel_fl_velocity" joint="wheel_fl_joint" />
+        <jointpos name="wheel_fr_position" joint="wheel_fr_joint" />
+        <jointvel name="wheel_fr_velocity" joint="wheel_fr_joint" />
+        <jointpos name="wheel_rl_position" joint="wheel_rl_joint" />
+        <jointvel name="wheel_rl_velocity" joint="wheel_rl_joint" />
+        <jointpos name="wheel_rr_position" joint="wheel_rr_joint" />
+        <jointvel name="wheel_rr_velocity" joint="wheel_rr_joint" />
+        <accelerometer name="imu_accelerometer" site="imu_site" />
+        <gyro name="imu_gyroscope" site="imu_site" />
+        <framepos name="gt_position" objtype="body" objname="base_link" />
+        <framequat name="gt_orientation" objtype="body" objname="base_link" />
+    </sensor>
+</mujocoinclude>

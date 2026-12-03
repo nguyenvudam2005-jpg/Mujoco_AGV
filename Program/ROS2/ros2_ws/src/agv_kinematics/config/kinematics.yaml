@@ -1,0 +1,4 @@
+agv_kinematics_node:
+  ros__parameters:
+    command_rate: 100.0
+    command_timeout: 0.5

@@ -1,0 +1,821 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1796030465.6581244,
+    "seen": 1796265572.8994298,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "ast_empty": true
+  },
+  ".vscode/extensions.json": {
+    "mtime": 1796030331.3379447,
+    "seen": 1796265572.8994403,
+    "ast_hash": "630b54d036f7e7995913e38fc51400ac",
+    "semantic_hash": "630b54d036f7e7995913e38fc51400ac",
+    "ast_empty": true
+  },
+  ".vscode/settings.json": {
+    "mtime": 1796050061.3489277,
+    "seen": 1796265572.8994434,
+    "ast_hash": "fdb8e89c302d988c6d9658561072914e",
+    "semantic_hash": "fdb8e89c302d988c6d9658561072914e",
+    "ast_empty": true
+  },
+  "Program/ROS2/ros2_ws/src/agv_bringup/launch/master.launch.py": {
+    "mtime": 1796267288.5949104,
+    "seen": 1796267649.8058467,
+    "ast_hash": "6e991a784cb55c91f4d26456e839863e",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_bringup/launch/phase05.launch.py": {
+    "mtime": 1796229910.7437084,
+    "seen": 1796265572.8998559,
+    "ast_hash": "2ca16bbb032945ab52a2836d5c542ec9",
+    "semantic_hash": "2ca16bbb032945ab52a2836d5c542ec9"
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/config/pid.yaml": {
+    "mtime": 1796229096.934557,
+    "seen": 1796265572.9000595,
+    "ast_hash": "32b562f5015c76448903612239aa685f",
+    "semantic_hash": "32b562f5015c76448903612239aa685f"
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/include/agv_controller/motor_control_logic.hpp": {
+    "mtime": 1796268939.0964782,
+    "seen": 1796269460.310742,
+    "ast_hash": "a76b43c9200f6da7df100a0fff9e9cb6",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/include/agv_controller/pid_controller.hpp": {
+    "mtime": 1796207273.4506521,
+    "seen": 1796265572.9004486,
+    "ast_hash": "912a5e7563d02c5d55d6f1597050de6a",
+    "semantic_hash": "912a5e7563d02c5d55d6f1597050de6a"
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/include/agv_controller/torque_model_limits.hpp": {
+    "mtime": 1796208267.2196984,
+    "seen": 1796265572.9006326,
+    "ast_hash": "503f7e3d10d3f0fb6dd20451a7b2b92f",
+    "semantic_hash": "503f7e3d10d3f0fb6dd20451a7b2b92f"
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/include/agv_controller/wheel_pid_manager.hpp": {
+    "mtime": 1796227664.182027,
+    "seen": 1796265572.9008245,
+    "ast_hash": "888e435a79a59cf2b599a27d9968423e",
+    "semantic_hash": "888e435a79a59cf2b599a27d9968423e"
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/launch/motor_controller.launch.py": {
+    "mtime": 1796210704.445695,
+    "seen": 1796265572.901018,
+    "ast_hash": "cde88b7c6378f4d35c580c02a43dbc49",
+    "semantic_hash": "cde88b7c6378f4d35c580c02a43dbc49"
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/scripts/pose_controller_node.py": {
+    "mtime": 1796239238.7167022,
+    "seen": 1796265572.9012053,
+    "ast_hash": "40db56fdfa21c4c86eee28eb2ac46053",
+    "semantic_hash": "40db56fdfa21c4c86eee28eb2ac46053"
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/src/motor_control_logic.cpp": {
+    "mtime": 1796268946.101367,
+    "seen": 1796269460.3107624,
+    "ast_hash": "84c36d8841070d16bd9e389a9a209ddc",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/src/motor_controller_node.cpp": {
+    "mtime": 1796268939.5998516,
+    "seen": 1796269460.3107655,
+    "ast_hash": "fba76974befca31e74dd3868eaaddf2e",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/src/pid_controller.cpp": {
+    "mtime": 1796207294.6011455,
+    "seen": 1796265572.9025285,
+    "ast_hash": "b97adde5d213d32aff4c069bb7c80c64",
+    "semantic_hash": "b97adde5d213d32aff4c069bb7c80c64"
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/src/torque_model_limits.cpp": {
+    "mtime": 1796208267.4209313,
+    "seen": 1796265572.9029756,
+    "ast_hash": "3d8c4ee01b8fb52de08bdeccfb7f4cc8",
+    "semantic_hash": "3d8c4ee01b8fb52de08bdeccfb7f4cc8"
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/src/wheel_pid_config_yaml.cpp": {
+    "mtime": 1796210704.2794354,
+    "seen": 1796265572.903392,
+    "ast_hash": "7f4ba7b0c5cda2dd768dad3428d1dd43",
+    "semantic_hash": "7f4ba7b0c5cda2dd768dad3428d1dd43"
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/src/wheel_pid_manager.cpp": {
+    "mtime": 1796227664.397634,
+    "seen": 1796265572.9038298,
+    "ast_hash": "d14b8d3675f9d9f12894947a9f51dfba",
+    "semantic_hash": "d14b8d3675f9d9f12894947a9f51dfba"
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/test/test_motor_control_logic.cpp": {
+    "mtime": 1796269432.3438516,
+    "seen": 1796269460.3107867,
+    "ast_hash": "72f2d7c264d3a9c9ed4765b4361e32a4",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/test/test_motor_node_ros.launch.py": {
+    "mtime": 1796267438.7791662,
+    "seen": 1796267649.8059056,
+    "ast_hash": "509fe538bd47f75a9dd878955ccb0ed5",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/test/test_pid_controller.cpp": {
+    "mtime": 1796207368.9517374,
+    "seen": 1796265572.9052043,
+    "ast_hash": "4d08c47e68d0547ab89fbe108a257030",
+    "semantic_hash": "4d08c47e68d0547ab89fbe108a257030"
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/test/test_wheel_pid_config.cpp": {
+    "mtime": 1796229097.3546598,
+    "seen": 1796265572.9056175,
+    "ast_hash": "4a04a97d30e7e84103bb3f9db9cfbe96",
+    "semantic_hash": "4a04a97d30e7e84103bb3f9db9cfbe96"
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/test/test_wheel_pid_manager.cpp": {
+    "mtime": 1796207765.0608582,
+    "seen": 1796265572.9060416,
+    "ast_hash": "e7b58e4464a4325a639fd69c120dc844",
+    "semantic_hash": "e7b58e4464a4325a639fd69c120dc844"
+  },
+  "Program/ROS2/ros2_ws/src/agv_description/config/robot.yaml": {
+    "mtime": 1796203320.6117442,
+    "seen": 1796265572.9064898,
+    "ast_hash": "a5d007d4ad82e4f91b1e27fdc709fd7a",
+    "semantic_hash": "a5d007d4ad82e4f91b1e27fdc709fd7a"
+  },
+  "Program/ROS2/ros2_ws/src/agv_kinematics/config/kinematics.yaml": {
+    "mtime": 1796204139.9374113,
+    "seen": 1796265572.9069664,
+    "ast_hash": "5a4b89b2a14a67224f51bb8b6141987d",
+    "semantic_hash": "5a4b89b2a14a67224f51bb8b6141987d"
+  },
+  "Program/ROS2/ros2_ws/src/agv_kinematics/include/agv_kinematics/mecanum_kinematics.hpp": {
+    "mtime": 1796203831.8366022,
+    "seen": 1796265572.907435,
+    "ast_hash": "6d09e057dfe0813f4a450d5796af8ce8",
+    "semantic_hash": "6d09e057dfe0813f4a450d5796af8ce8"
+  },
+  "Program/ROS2/ros2_ws/src/agv_kinematics/include/agv_kinematics/node_logic.hpp": {
+    "mtime": 1796204096.7181911,
+    "seen": 1796265572.907868,
+    "ast_hash": "171409b868041a95e1cfe101d6130291",
+    "semantic_hash": "171409b868041a95e1cfe101d6130291"
+  },
+  "Program/ROS2/ros2_ws/src/agv_kinematics/launch/kinematics.launch.py": {
+    "mtime": 1796204140.5550952,
+    "seen": 1796265572.9083166,
+    "ast_hash": "39953a759cdadac52d033ac66c64278b",
+    "semantic_hash": "39953a759cdadac52d033ac66c64278b"
+  },
+  "Program/ROS2/ros2_ws/src/agv_kinematics/src/agv_kinematics_node.cpp": {
+    "mtime": 1796204139.3525484,
+    "seen": 1796265572.9087658,
+    "ast_hash": "b2f64300759d723eea9b9985008ad0eb",
+    "semantic_hash": "b2f64300759d723eea9b9985008ad0eb"
+  },
+  "Program/ROS2/ros2_ws/src/agv_kinematics/src/mecanum_kinematics.cpp": {
+    "mtime": 1796203832.0406237,
+    "seen": 1796265572.9091969,
+    "ast_hash": "5418ee2dc897bd14d257a7da98ad3167",
+    "semantic_hash": "5418ee2dc897bd14d257a7da98ad3167"
+  },
+  "Program/ROS2/ros2_ws/src/agv_kinematics/src/node_logic.cpp": {
+    "mtime": 1796204187.9900458,
+    "seen": 1796265572.9096162,
+    "ast_hash": "d7b8fe7af68cbd64a84b01402310376e",
+    "semantic_hash": "d7b8fe7af68cbd64a84b01402310376e"
+  },
+  "Program/ROS2/ros2_ws/src/agv_kinematics/src/robot_geometry_yaml.cpp": {
+    "mtime": 1796203525.2718844,
+    "seen": 1796265572.9100215,
+    "ast_hash": "e84cd7d08b784ddbb9d05aed91c89bed",
+    "semantic_hash": "e84cd7d08b784ddbb9d05aed91c89bed"
+  },
+  "Program/ROS2/ros2_ws/src/agv_kinematics/test/test_forward.cpp": {
+    "mtime": 1796203888.0048685,
+    "seen": 1796265572.9104807,
+    "ast_hash": "5ee96eb2c1097e075b4f70b7b4d90dc7",
+    "semantic_hash": "5ee96eb2c1097e075b4f70b7b4d90dc7"
+  },
+  "Program/ROS2/ros2_ws/src/agv_kinematics/test/test_geometry_yaml.cpp": {
+    "mtime": 1796203573.534877,
+    "seen": 1796265572.9109113,
+    "ast_hash": "b37b1d2bf43828379c7aa7632cedd137",
+    "semantic_hash": "b37b1d2bf43828379c7aa7632cedd137"
+  },
+  "Program/ROS2/ros2_ws/src/agv_kinematics/test/test_inverse.cpp": {
+    "mtime": 1796203573.3173738,
+    "seen": 1796265572.9113145,
+    "ast_hash": "50382e60872d2774ecfd92469dffd4cf",
+    "semantic_hash": "50382e60872d2774ecfd92469dffd4cf"
+  },
+  "Program/ROS2/ros2_ws/src/agv_kinematics/test/test_node_logic.cpp": {
+    "mtime": 1796204178.9920688,
+    "seen": 1796265572.9116833,
+    "ast_hash": "328e7a0c71168c447cad61dc5c2090c6",
+    "semantic_hash": "328e7a0c71168c447cad61dc5c2090c6"
+  },
+  "Program/ROS2/ros2_ws/src/agv_kinematics/test/test_node_ros.launch.py": {
+    "mtime": 1796204250.3398063,
+    "seen": 1796265572.9120307,
+    "ast_hash": "f6bf1806bb2c8df22b33f4ba72ffea83",
+    "semantic_hash": "f6bf1806bb2c8df22b33f4ba72ffea83"
+  },
+  "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/agv_mujoco_bridge/__init__.py": {
+    "mtime": 1796199822.3660743,
+    "seen": 1796265572.912417,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/agv_mujoco_bridge/actuator_contract.py": {
+    "mtime": 1796208821.2378232,
+    "seen": 1796265572.9127748,
+    "ast_hash": "bc60fa1ba3e21c8d2c9d27604d329437",
+    "semantic_hash": "bc60fa1ba3e21c8d2c9d27604d329437"
+  },
+  "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/agv_mujoco_bridge/bridge_node.py": {
+    "mtime": 1796284131.3284256,
+    "seen": 1796284228.1379664,
+    "ast_hash": "22e0284374a64a0f41e042822024dd0c",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/agv_mujoco_bridge/debug_csv.py": {
+    "mtime": 1796229927.6963663,
+    "seen": 1796265572.9134462,
+    "ast_hash": "5332a1782ff6f1102680f05cae3f6a7c",
+    "semantic_hash": "5332a1782ff6f1102680f05cae3f6a7c"
+  },
+  "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/config/simulation.yaml": {
+    "mtime": 1796208821.6556678,
+    "seen": 1796265572.9137986,
+    "ast_hash": "4748c0ef5fea74ab3580ba78cd8720fd",
+    "semantic_hash": "4748c0ef5fea74ab3580ba78cd8720fd"
+  },
+  "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/launch/bridge.launch.py": {
+    "mtime": 1796208859.088235,
+    "seen": 1796265572.914137,
+    "ast_hash": "dcd161e01da1ab4eebbeda74164c7716",
+    "semantic_hash": "dcd161e01da1ab4eebbeda74164c7716"
+  },
+  "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/setup.py": {
+    "mtime": 1796200332.4633942,
+    "seen": 1796265572.9145112,
+    "ast_hash": "c7c525750d175376951b86d064ef1af2",
+    "semantic_hash": "c7c525750d175376951b86d064ef1af2"
+  },
+  "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/test/test_actuator_contract.py": {
+    "mtime": 1796208939.9563956,
+    "seen": 1796265572.9149768,
+    "ast_hash": "1cdb9c8f5a6b868e243fa9ff34755378",
+    "semantic_hash": "1cdb9c8f5a6b868e243fa9ff34755378"
+  },
+  "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/test/test_bridge_ros_integration.py": {
+    "mtime": 1796237985.578278,
+    "seen": 1796265572.915552,
+    "ast_hash": "6800b0b47493b277f1b55bc702458d16",
+    "semantic_hash": "6800b0b47493b277f1b55bc702458d16"
+  },
+  "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/test/test_debug_csv.py": {
+    "mtime": 1796230025.9060404,
+    "seen": 1796265572.9161232,
+    "ast_hash": "dc5a3a298ab6633ba15781b523180560",
+    "semantic_hash": "dc5a3a298ab6633ba15781b523180560"
+  },
+  "Program/ROS2/ros2_ws/src/agv_odometry/scripts/odometry_node.py": {
+    "mtime": 1796239202.409423,
+    "seen": 1796265572.916738,
+    "ast_hash": "ea866f6f4edab3f02f425264850d0688",
+    "semantic_hash": "ea866f6f4edab3f02f425264850d0688"
+  },
+  "Program/ROS2/ros2_ws/src/agv_trajectory/agv_trajectory/__init__.py": {
+    "mtime": 1796199822.3706028,
+    "seen": 1796265572.9171226,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "Program/ROS2/ros2_ws/src/agv_trajectory/agv_trajectory/control_center.py": {
+    "mtime": 1796269486.2275896,
+    "seen": 1796269524.5136654,
+    "ast_hash": "e4e57c78f942e8482a94294c0ccaaf22",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_trajectory/agv_trajectory/planning.py": {
+    "mtime": 1796267458.8475084,
+    "seen": 1796267649.806001,
+    "ast_hash": "ef95f19fc6a2c0f3d098c654014d9e74",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_trajectory/agv_trajectory/serial_monitor.py": {
+    "mtime": 1796269485.969151,
+    "seen": 1796269524.51367,
+    "ast_hash": "078c014136055a64554d80ae942697dc",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_trajectory/setup.py": {
+    "mtime": 1796239417.7052083,
+    "seen": 1796265572.9185874,
+    "ast_hash": "7aa8a8697008fda6da5a67f017632526",
+    "semantic_hash": "7aa8a8697008fda6da5a67f017632526"
+  },
+  "Program/Simulation/MuJoCo/scripts/analyze_isolated_stability.py": {
+    "mtime": 1796235635.523965,
+    "seen": 1796265572.91888,
+    "ast_hash": "985a9797a4fce0de7b69dc7cace30310",
+    "semantic_hash": "985a9797a4fce0de7b69dc7cace30310"
+  },
+  "Program/Simulation/MuJoCo/scripts/analyze_motor_debug.py": {
+    "mtime": 1796235947.6402378,
+    "seen": 1796265572.919174,
+    "ast_hash": "6af3690d844fdf78d65f18ee205d0d21",
+    "semantic_hash": "6af3690d844fdf78d65f18ee205d0d21"
+  },
+  "Program/Simulation/MuJoCo/scripts/generate_model.py": {
+    "mtime": 1796050943.0116136,
+    "seen": 1796265572.919461,
+    "ast_hash": "be29bece4829117fcdcfcbb1916badd0",
+    "semantic_hash": "be29bece4829117fcdcfcbb1916badd0"
+  },
+  "Program/Simulation/MuJoCo/scripts/inspect_motor_dynamics.py": {
+    "mtime": 1796234195.6564207,
+    "seen": 1796265572.919749,
+    "ast_hash": "5f51e75a6f137ca16cd71e619eaad641",
+    "semantic_hash": "5f51e75a6f137ca16cd71e619eaad641"
+  },
+  "Program/Simulation/MuJoCo/scripts/isolated_pid_shim.cpp": {
+    "mtime": 1796234046.0193572,
+    "seen": 1796265572.9200256,
+    "ast_hash": "3dcffc255fc647415d0ae2e3ce283a47",
+    "semantic_hash": "3dcffc255fc647415d0ae2e3ce283a47"
+  },
+  "Program/Simulation/MuJoCo/scripts/measure_motor_rates.py": {
+    "mtime": 1796235802.9170487,
+    "seen": 1796265572.920319,
+    "ast_hash": "84bcee887249696467f3e4d3cea38976",
+    "semantic_hash": "84bcee887249696467f3e4d3cea38976"
+  },
+  "Program/Simulation/MuJoCo/scripts/parse_logs.py": {
+    "mtime": 1796052129.5305302,
+    "seen": 1796265572.9206057,
+    "ast_hash": "9e4205fc90eeaf2678ff0ad896b4eb33",
+    "semantic_hash": "9e4205fc90eeaf2678ff0ad896b4eb33"
+  },
+  "Program/Simulation/MuJoCo/scripts/prepare_b45_40_config.py": {
+    "mtime": 1796235758.6934397,
+    "seen": 1796265572.9209116,
+    "ast_hash": "93fb4566801ad268ec196ac8977895d4",
+    "semantic_hash": "93fb4566801ad268ec196ac8977895d4"
+  },
+  "Program/Simulation/MuJoCo/scripts/prepare_b45_controls.py": {
+    "mtime": 1796229983.8652108,
+    "seen": 1796265572.9211845,
+    "ast_hash": "73aa7994d8737fbb6d70e5991d90e8dd",
+    "semantic_hash": "73aa7994d8737fbb6d70e5991d90e8dd"
+  },
+  "Program/Simulation/MuJoCo/scripts/run_simulation.py": {
+    "mtime": 1796051466.9898503,
+    "seen": 1796265572.921477,
+    "ast_hash": "c321d03c8e1f45b301119ffdcc434af3",
+    "semantic_hash": "c321d03c8e1f45b301119ffdcc434af3"
+  },
+  "Program/Simulation/MuJoCo/scripts/test_isolated_motor.py": {
+    "mtime": 1796235605.2207687,
+    "seen": 1796265572.9217575,
+    "ast_hash": "2d5e579f4a9c4bb3e351def56230a727",
+    "semantic_hash": "2d5e579f4a9c4bb3e351def56230a727"
+  },
+  "Program/Simulation/MuJoCo/scripts/test_torque_actuator.py": {
+    "mtime": 1796207124.9934442,
+    "seen": 1796265572.9220438,
+    "ast_hash": "4521f18e186908f50ed12866d4999688",
+    "semantic_hash": "4521f18e186908f50ed12866d4999688"
+  },
+  "Tests/Automation/check_domain.py": {
+    "mtime": 1796237960.8969703,
+    "seen": 1796265572.9223542,
+    "ast_hash": "8e4b648521bd6abf133c93fbb6184842",
+    "semantic_hash": "8e4b648521bd6abf133c93fbb6184842"
+  },
+  "Tests/Automation/common.py": {
+    "mtime": 1796238793.6401277,
+    "seen": 1796265572.9226449,
+    "ast_hash": "27462ca4e17431fdf90b7eba2c417579",
+    "semantic_hash": "27462ca4e17431fdf90b7eba2c417579"
+  },
+  "Tests/Automation/generate_report.py": {
+    "mtime": 1796238280.449476,
+    "seen": 1796265572.922923,
+    "ast_hash": "0c6e855d0a27515b35942eb296c9f2c3",
+    "semantic_hash": "0c6e855d0a27515b35942eb296c9f2c3"
+  },
+  "Tests/Automation/master_probe.py": {
+    "mtime": 1796269047.6025298,
+    "seen": 1796269460.3110313,
+    "ast_hash": "6865106ee4744f2c2693836b917c0cc0",
+    "semantic_hash": ""
+  },
+  "Tests/Automation/metrics.py": {
+    "mtime": 1796238690.039076,
+    "seen": 1796265572.9234383,
+    "ast_hash": "4d526494706601b7893de778b9b115ae",
+    "semantic_hash": "4d526494706601b7893de778b9b115ae"
+  },
+  "Tests/Automation/motor_worker.py": {
+    "mtime": 1796267831.9727688,
+    "seen": 1796267894.2676187,
+    "ast_hash": "bec8d47a3cbe8cb53755b78892fb2420",
+    "semantic_hash": ""
+  },
+  "Tests/Automation/run_all.py": {
+    "mtime": 1796237865.097015,
+    "seen": 1796265572.9238899,
+    "ast_hash": "28e54459ba0d7380d986a348454cfdd4",
+    "semantic_hash": "28e54459ba0d7380d986a348454cfdd4"
+  },
+  "Tests/Automation/run_motor_pid.py": {
+    "mtime": 1796238754.4098606,
+    "seen": 1796265572.924101,
+    "ast_hash": "fed3dbab1d24e94184d6ced37b0974cf",
+    "semantic_hash": "fed3dbab1d24e94184d6ced37b0974cf"
+  },
+  "Tests/Automation/run_odometry.py": {
+    "mtime": 1796237560.2001688,
+    "seen": 1796265572.9243255,
+    "ast_hash": "fbb28b238052b83459e973c37a8899db",
+    "semantic_hash": "fbb28b238052b83459e973c37a8899db"
+  },
+  "Tests/Automation/run_pose.py": {
+    "mtime": 1796237560.4004636,
+    "seen": 1796265572.9245427,
+    "ast_hash": "ce5e1c991b3fcbda5417d82aab6c2ff2",
+    "semantic_hash": "ce5e1c991b3fcbda5417d82aab6c2ff2"
+  },
+  "Tests/Automation/run_system.py": {
+    "mtime": 1796237560.8247378,
+    "seen": 1796265572.924768,
+    "ast_hash": "0a59a1fca977d0c68d2bea7226d21e4c",
+    "semantic_hash": "0a59a1fca977d0c68d2bea7226d21e4c"
+  },
+  "Tests/Automation/run_trajectory.py": {
+    "mtime": 1796237560.6093743,
+    "seen": 1796265572.9250143,
+    "ast_hash": "dbc28b96c0dcda9d84ec3d7ee1f0ff4e",
+    "semantic_hash": "dbc28b96c0dcda9d84ec3d7ee1f0ff4e"
+  },
+  "Tests/Unit/test_batch_automation.py": {
+    "mtime": 1796238591.7876244,
+    "seen": 1796265572.9252486,
+    "ast_hash": "e94407505a05d3d617b4e37d28d39eb8",
+    "semantic_hash": "e94407505a05d3d617b4e37d28d39eb8"
+  },
+  "Tests/Unit/test_isolated_motor_experiment.py": {
+    "mtime": 1796235829.4242048,
+    "seen": 1796265572.9254825,
+    "ast_hash": "09c072ad96b071562b8e1be7f6448587",
+    "semantic_hash": "09c072ad96b071562b8e1be7f6448587"
+  },
+  "Tests/Unit/test_master_demo_core.py": {
+    "mtime": 1796267459.2355816,
+    "seen": 1796267649.8060935,
+    "ast_hash": "8aab7bd9598f0ce05fd66f00f78f9047",
+    "semantic_hash": ""
+  },
+  "Tests/Unit/test_serial_monitor.py": {
+    "mtime": 1796269290.304861,
+    "seen": 1796269460.3111408,
+    "ast_hash": "030494ed8dfa5bc699f28e7d6057e9f6",
+    "semantic_hash": ""
+  },
+  "Tests/Unit/test_trajectory_suite.py": {
+    "mtime": 1796267503.8040624,
+    "seen": 1796267649.8060994,
+    "ast_hash": "c04c1e122e8e4208906591a041d52c68",
+    "semantic_hash": ""
+  },
+  "run_agv.py": {
+    "mtime": 1796269047.9411142,
+    "seen": 1796269460.311161,
+    "ast_hash": "99a94dbcfb3880cc2f4b599925342029",
+    "semantic_hash": ""
+  },
+  "Tests/Automation/master_tests.py": {
+    "mtime": 1796269131.781452,
+    "seen": 1796269460.3110385,
+    "ast_hash": "75305ba8ad1b79ff76c10217d22149a5",
+    "semantic_hash": ""
+  },
+  "Tests/Automation/trajectory_suite.py": {
+    "mtime": 1796267916.685259,
+    "seen": 1796267930.0099425,
+    "ast_hash": "01207c6671f33855256c54473dafd6c8",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1796287196.459567,
+    "seen": 1796287215.3698428,
+    "ast_hash": "cdf966cd81557202b90aa77f11531854",
+    "semantic_hash": ""
+  },
+  "AI/ARCHITECTURE.md": {
+    "mtime": 1796287186.289325,
+    "seen": 1796287215.3698463,
+    "ast_hash": "1e9e1af9cb4f407d37202e64ad5af65f",
+    "semantic_hash": ""
+  },
+  "AI/DECISIONS.md": {
+    "mtime": 1796287186.291336,
+    "seen": 1796287215.3698492,
+    "ast_hash": "03e8679980c5f462a868eed8fa2c9fa6",
+    "semantic_hash": ""
+  },
+  "AI/HANDOFF.md": {
+    "mtime": 1796287186.2923355,
+    "seen": 1796287215.3698518,
+    "ast_hash": "ec2fe37d0de4d0d2dd078e0be5418950",
+    "semantic_hash": ""
+  },
+  "AI/PLUGINS.md": {
+    "mtime": 1796287155.784716,
+    "seen": 1796287215.3698542,
+    "ast_hash": "644aef21d38eee794175ab81ec3ba70a",
+    "semantic_hash": ""
+  },
+  "AI/PROJECT.md": {
+    "mtime": 1796287186.2848854,
+    "seen": 1796287215.3698568,
+    "ast_hash": "99cb93cc3982335cef99e9932b7332eb",
+    "semantic_hash": ""
+  },
+  "AI/STATE.md": {
+    "mtime": 1796287186.289325,
+    "seen": 1796287215.369859,
+    "ast_hash": "5bffebd60634342239048f3f986b6f0e",
+    "semantic_hash": ""
+  },
+  "AI/TASKS.md": {
+    "mtime": 1796287186.290341,
+    "seen": 1796287215.3698614,
+    "ast_hash": "232ddf23e903a6ab75cfb50676a461e3",
+    "semantic_hash": ""
+  },
+  "AI/TEST_PLAN.md": {
+    "mtime": 1796287186.2923355,
+    "seen": 1796287215.369864,
+    "ast_hash": "d06922bd91ecdbab4f3f9dea156622b6",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1796199859.862438,
+    "seen": 1796265996.8422697,
+    "ast_hash": "974268b97041c5ebd3dc8c4de7b38e28",
+    "semantic_hash": ""
+  },
+  "Docs/Architecture/CONTROL_SYSTEM.md": {
+    "mtime": 1796265951.372895,
+    "seen": 1796265996.8422713,
+    "ast_hash": "c67b873adb36af2faf25c65a6e0bf52e",
+    "semantic_hash": ""
+  },
+  "Docs/Architecture/DATA_FLOW.md": {
+    "mtime": 1796265878.3549404,
+    "seen": 1796265996.8422725,
+    "ast_hash": "fb13758bbdeb16d870d2df748c2c2dae",
+    "semantic_hash": ""
+  },
+  "Docs/Architecture/DEPENDENCIES.md": {
+    "mtime": 1796265878.5307689,
+    "seen": 1796265996.8422737,
+    "ast_hash": "0b0892276b704996b6813830be2c8062",
+    "semantic_hash": ""
+  },
+  "Docs/Architecture/README.md": {
+    "mtime": 1796265877.4599712,
+    "seen": 1796265996.8422754,
+    "ast_hash": "bcddcde87a2e076d987a0e88b3bfafad",
+    "semantic_hash": ""
+  },
+  "Docs/Architecture/ROS2_GRAPH.md": {
+    "mtime": 1796265877.8287835,
+    "seen": 1796265996.8422766,
+    "ast_hash": "a91b4596190c6240cef62955fcff7c9e",
+    "semantic_hash": ""
+  },
+  "Docs/Architecture/STATE_MACHINE.md": {
+    "mtime": 1796287120.1500542,
+    "seen": 1796287215.3698812,
+    "ast_hash": "2d4c72350dcdcfcd29894d54bb617b32",
+    "semantic_hash": ""
+  },
+  "Docs/Architecture/SYSTEM_ARCHITECTURE.md": {
+    "mtime": 1796269265.95258,
+    "seen": 1796269460.3112838,
+    "ast_hash": "8453ac2ae1b5fd0e2037e1900b85fa6f",
+    "semantic_hash": ""
+  },
+  "Docs/B45_20_MOTOR_ANALYSIS.md": {
+    "mtime": 1796230143.7381005,
+    "seen": 1796265996.8422806,
+    "ast_hash": "191bf473795bcc225c7dd07e178217a6",
+    "semantic_hash": ""
+  },
+  "Docs/B45_31_7_ISOLATED_MOTOR.md": {
+    "mtime": 1796234781.6001685,
+    "seen": 1796265996.8422823,
+    "ast_hash": "3a9d33ab4f405f1bab0a07fc55ac3037",
+    "semantic_hash": ""
+  },
+  "Docs/B45_40_MOTOR_200HZ.md": {
+    "mtime": 1796235927.5047648,
+    "seen": 1796265996.8422835,
+    "ast_hash": "e6760ec37b9f8708e53524ea18f02cd5",
+    "semantic_hash": ""
+  },
+  "Docs/CONTROL_THEORY.md": {
+    "mtime": 1796209110.6830401,
+    "seen": 1796265996.842285,
+    "ast_hash": "44105d1a9f20da24e49b3b67b23faf46",
+    "semantic_hash": ""
+  },
+  "Docs/COORDINATE_SYSTEM.md": {
+    "mtime": 1796035946.7891886,
+    "seen": 1796265996.8422863,
+    "ast_hash": "d1b79943159434003b9afb9c73e64396",
+    "semantic_hash": ""
+  },
+  "Docs/INSTALLATION.md": {
+    "mtime": 1796202863.6372004,
+    "seen": 1796265996.8422875,
+    "ast_hash": "d4c2a7f3e9ecb6bf5565d0d43e6410ea",
+    "semantic_hash": ""
+  },
+  "Docs/KINEMATICS.md": {
+    "mtime": 1796206455.1020198,
+    "seen": 1796265996.842289,
+    "ast_hash": "daa5227ef1be68154038cb18876cac0c",
+    "semantic_hash": ""
+  },
+  "Docs/REQUIREMENTS.md": {
+    "mtime": 1796199859.8957708,
+    "seen": 1796265996.8422902,
+    "ast_hash": "3fb61f89b5e6d8cfc46da178d60ee68a",
+    "semantic_hash": ""
+  },
+  "Docs/ROBOT_SPEC.md": {
+    "mtime": 1796287120.3783836,
+    "seen": 1796287215.3698983,
+    "ast_hash": "18ef26713989a3ad48ff962acdd259ac",
+    "semantic_hash": ""
+  },
+  "Docs/ROS2_TOPICS.md": {
+    "mtime": 1796266016.3734946,
+    "seen": 1796267649.806188,
+    "ast_hash": "dd1d5ac37435ffa8e7d61f33e6c5968a",
+    "semantic_hash": ""
+  },
+  "Docs/USER_GUIDE.md": {
+    "mtime": 1796266031.4419453,
+    "seen": 1796267649.8061905,
+    "ast_hash": "4ee5d5ea8e36f90b7afc6c0675c2c34b",
+    "semantic_hash": ""
+  },
+  "Khung.md": {
+    "mtime": 1796049411.5413928,
+    "seen": 1796265996.842296,
+    "ast_hash": "67330df35687e71eac5ab7a11ee49fb7",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_bringup/CMakeLists.txt": {
+    "mtime": 1796267288.4134026,
+    "seen": 1796267649.8061962,
+    "ast_hash": "bd657472b07df02611cf13de4b9ab697",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/CMakeLists.txt": {
+    "mtime": 1796267317.1634333,
+    "seen": 1796267649.806199,
+    "ast_hash": "d0d79cf3da499af49b3a4d64f4c48231",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_description/CMakeLists.txt": {
+    "mtime": 1796203174.5057013,
+    "seen": 1796265996.8422997,
+    "ast_hash": "4bc2ebdbd67da6e4179d639263455314",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_kinematics/CMakeLists.txt": {
+    "mtime": 1796204715.2612817,
+    "seen": 1796265996.8423011,
+    "ast_hash": "8220ff73f37b3340bca43522dd589919",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_kinematics/test/README.md": {
+    "mtime": 1796204339.983786,
+    "seen": 1796265996.8423028,
+    "ast_hash": "e3dc924a90a50bec5a3da5c23587adf8",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/README.md": {
+    "mtime": 1796227829.5985901,
+    "seen": 1796265996.842304,
+    "ast_hash": "26527788656ed6b3eec1e3f211ceac22",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_odometry/CMakeLists.txt": {
+    "mtime": 1796239201.6107402,
+    "seen": 1796265996.8423054,
+    "ast_hash": "39f7c6325be9aba4693d4893cb42e89f",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_trajectory/agv_trajectory/web/index.html": {
+    "mtime": 1796284243.7220242,
+    "seen": 1796287215.3699164,
+    "ast_hash": "b0877d55366df2ef3ef56c1369267ebd",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796287186.2848854,
+    "seen": 1796287215.3699179,
+    "ast_hash": "83c761c61c7f92f77caa9315fe5cbb4f",
+    "semantic_hash": ""
+  },
+  "Tests/Automation/README.md": {
+    "mtime": 1796238793.8142843,
+    "seen": 1796265996.8423097,
+    "ast_hash": "1e1bb03b8ee371f784e2efd8fa7d03ac",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_bringup/config/settling.yaml": {
+    "mtime": 1796267289.1563845,
+    "seen": 1796267649.8058414,
+    "ast_hash": "b8edde8b98077b0138f91b1fa64994c2",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/include/agv_controller/encoder_timing.hpp": {
+    "mtime": 1796267872.4084969,
+    "seen": 1796267894.2673633,
+    "ast_hash": "391f8a39e965d75e4cafd6d25b780b83",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_controller/test/test_encoder_timing.cpp": {
+    "mtime": 1796267872.6210115,
+    "seen": 1796267894.2674127,
+    "ast_hash": "d9bb43dbe7d4a1bc399fcb7f2910df24",
+    "semantic_hash": ""
+  },
+  "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/agv_mujoco_bridge/viewer_process.py": {
+    "mtime": 1796268789.0218575,
+    "seen": 1796269460.3108652,
+    "ast_hash": "3d4f3436360986ef880b6b7ff75204d9",
+    "semantic_hash": ""
+  },
+  "Tests/Unit/test_viewer_snapshot.py": {
+    "mtime": 1796269284.4750485,
+    "seen": 1796269460.3111541,
+    "ast_hash": "ecf76d2d85b84de60e6d226a567e1e95",
+    "semantic_hash": ""
+  },
+  "Docs/PROJECT_AUDIT.md": {
+    "mtime": 1796266280.0984106,
+    "seen": 1796267649.806179,
+    "ast_hash": "f22a85c9d052ebfd978fd8a8b7ffb0f0",
+    "semantic_hash": ""
+  },
+  "Tests/Automation/connection_test.py": {
+    "mtime": 1796269502.3539631,
+    "seen": 1796269524.513702,
+    "ast_hash": "f06405b46fbbcb5ac91ac53494cf9a29",
+    "semantic_hash": ""
+  },
+  "Tests/Unit/test_connection_test.py": {
+    "mtime": 1796269360.271702,
+    "seen": 1796269460.3111186,
+    "ast_hash": "31ba4940150a107a8e686f720b2fa60a",
+    "semantic_hash": ""
+  },
+  "Tests/Unit/test_bridge_topic_timing.py": {
+    "mtime": 1796284203.076223,
+    "seen": 1796284228.1380274,
+    "ast_hash": "cb1caccd39fc23b214196080d9b56bcf",
+    "semantic_hash": ""
+  },
+  "CHANGELOG.md": {
+    "mtime": 1796287155.5719652,
+    "seen": 1796287215.3698673,
+    "ast_hash": "481e9f895314c79616e3838c425da188",
+    "semantic_hash": ""
+  },
+  "Docs/Architecture/RELEASE_WORKFLOWS.md": {
+    "mtime": 1796287156.213421,
+    "seen": 1796287215.3698783,
+    "ast_hash": "7c382f7c030366a0664afe3c0fcf6a49",
+    "semantic_hash": ""
+  },
+  "Docs/TECHNICAL_V1.md": {
+    "mtime": 1796287156.001767,
+    "seen": 1796287215.369901,
+    "ast_hash": "4e18219eccdd7f89d794b3faf4ad0353",
+    "semantic_hash": ""
+  }
+}

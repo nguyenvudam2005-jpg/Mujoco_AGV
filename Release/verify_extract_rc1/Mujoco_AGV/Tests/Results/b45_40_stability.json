@@ -1,0 +1,195 @@
+{
+  "mujoco_version": "4.0.1",
+  "physics_dt_s": 0.001,
+  "pid_dt_s": 0.005,
+  "isolated_effective_inertia_kg_m2": 0.0006027668684463835,
+  "method": "Centered finite differences of MuJoCo mj_step at stationary zero-velocity contact-free equilibrium; integer physics steps and zero-order hold; unsaturated production PI, no transport jitter; linearization is local.",
+  "integrator_enum": 3,
+  "limits_kp": {
+    "ki_0.0": {
+      "delay_0_samples": 0.2413154834916027,
+      "delay_1_samples": 0.1211763487565572,
+      "delay_2_samples": 0.07517920269409795
+    },
+    "ki_0.025": {
+      "delay_0_samples": 0.24125298349129065,
+      "delay_1_samples": 0.12105228306268737,
+      "delay_2_samples": 0.07500080514212958
+    },
+    "ki_0.05": {
+      "delay_0_samples": 0.24119048349097783,
+      "delay_1_samples": 0.12092796444577969,
+      "delay_2_samples": 0.07482114215101908
+    }
+  },
+  "cases": {
+    "PI9": {
+      "kp": 0.02,
+      "ki": 0.025,
+      "delay_0_samples": {
+        "dominant_non_neutral_pole": [
+          0.9938645933868224,
+          0.0
+        ],
+        "magnitude": 0.9938645933868224,
+        "linear_velocity_stable": true
+      },
+      "delay_1_samples": {
+        "dominant_non_neutral_pole": [
+          0.993864116561936,
+          0.0
+        ],
+        "magnitude": 0.993864116561936,
+        "linear_velocity_stable": true
+      },
+      "delay_2_samples": {
+        "dominant_non_neutral_pole": [
+          0.9938636427359702,
+          0.0
+        ],
+        "magnitude": 0.9938636427359702,
+        "linear_velocity_stable": true
+      }
+    },
+    "K004": {
+      "kp": 0.04,
+      "ki": 0.025,
+      "delay_0_samples": {
+        "dominant_non_neutral_pole": [
+          0.996932493846707,
+          0.0
+        ],
+        "magnitude": 0.996932493846707,
+        "linear_velocity_stable": true
+      },
+      "delay_1_samples": {
+        "dominant_non_neutral_pole": [
+          0.9969323482407565,
+          0.0
+        ],
+        "magnitude": 0.9969323482407565,
+        "linear_velocity_stable": true
+      },
+      "delay_2_samples": {
+        "dominant_non_neutral_pole": [
+          0.996932203062123,
+          0.0
+        ],
+        "magnitude": 0.996932203062123,
+        "linear_velocity_stable": true
+      }
+    },
+    "PI4": {
+      "kp": 0.05,
+      "ki": 0.05,
+      "delay_0_samples": {
+        "dominant_non_neutral_pole": [
+          0.9950637465173011,
+          0.0
+        ],
+        "magnitude": 0.9950637465173011,
+        "linear_velocity_stable": true
+      },
+      "delay_1_samples": {
+        "dominant_non_neutral_pole": [
+          0.9950635538329743,
+          0.0
+        ],
+        "magnitude": 0.9950635538329743,
+        "linear_velocity_stable": true
+      },
+      "delay_2_samples": {
+        "dominant_non_neutral_pole": [
+          0.9950633620926664,
+          0.0
+        ],
+        "magnitude": 0.9950633620926664,
+        "linear_velocity_stable": true
+      }
+    },
+    "PI5": {
+      "kp": 0.075,
+      "ki": 0.05,
+      "delay_0_samples": {
+        "dominant_non_neutral_pole": [
+          0.9967038783453387,
+          0.0
+        ],
+        "magnitude": 0.9967038783453387,
+        "linear_velocity_stable": true
+      },
+      "delay_1_samples": {
+        "dominant_non_neutral_pole": [
+          0.9967037924104316,
+          0.0
+        ],
+        "magnitude": 0.9967037924104316,
+        "linear_velocity_stable": true
+      },
+      "delay_2_samples": {
+        "dominant_non_neutral_pole": [
+          0.8074315896615778,
+          0.5911300337642327
+        ],
+        "magnitude": 1.0006900063463837,
+        "linear_velocity_stable": false
+      }
+    },
+    "PI6": {
+      "kp": 0.1,
+      "ki": 0.05,
+      "delay_0_samples": {
+        "dominant_non_neutral_pole": [
+          0.9975234546388274,
+          0.0
+        ],
+        "magnitude": 0.9975234546388274,
+        "linear_velocity_stable": true
+      },
+      "delay_1_samples": {
+        "dominant_non_neutral_pole": [
+          0.9975234121579314,
+          0.0
+        ],
+        "magnitude": 0.9975234121579314,
+        "linear_velocity_stable": true
+      },
+      "delay_2_samples": {
+        "dominant_non_neutral_pole": [
+          0.8464891123136845,
+          0.683305818510577
+        ],
+        "magnitude": 1.0878651841455445,
+        "linear_velocity_stable": false
+      }
+    },
+    "PI3": {
+      "kp": 0.15,
+      "ki": 0.05,
+      "delay_0_samples": {
+        "dominant_non_neutral_pole": [
+          0.9983448925915969,
+          0.0
+        ],
+        "magnitude": 0.9983448925915969,
+        "linear_velocity_stable": true
+      },
+      "delay_1_samples": {
+        "dominant_non_neutral_pole": [
+          0.49655567607920326,
+          0.9966703628268248
+        ],
+        "magnitude": 1.1135166597693225,
+        "linear_velocity_stable": false
+      },
+      "delay_2_samples": {
+        "dominant_non_neutral_pole": [
+          0.9093931379788064,
+          0.8214067514518396
+        ],
+        "magnitude": 1.2254407087793373,
+        "linear_velocity_stable": false
+      }
+    }
+  }
+}

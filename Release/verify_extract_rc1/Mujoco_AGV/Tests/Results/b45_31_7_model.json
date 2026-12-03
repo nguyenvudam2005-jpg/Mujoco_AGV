@@ -1,0 +1,232 @@
+{
+  "model": "D:\\Job\\Project_persional\\Mujoco\\Program\\Simulation\\MuJoCo\\models\\world_torque.xml",
+  "mujoco_version": "4.0.1",
+  "physics_timestep_s": 0.002,
+  "pid_dt_s": 0.01,
+  "kp": 0.15,
+  "ki": 0.05,
+  "contact_count_at_initial_state": 0,
+  "limitations": "Initial mass matrix, no contact constraints; local scalar model, continuous viscous damping and ideal zero-order hold; no delay, saturation, roller damping, gravity, or coupling dynamics in poles.",
+  "wheels": {
+    "fl": {
+      "body_mass_kg": 0.22,
+      "body_principal_inertia_kg_m2": [
+        0.00010213500000000001,
+        0.00010213500000000001,
+        0.00011979
+      ],
+      "body_inertia_orientation_wxyz": [
+        0.7071067811865476,
+        -0.7071067811865476,
+        0.0,
+        0.0
+      ],
+      "joint_axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "joint_mass_matrix_diagonal_kg_m2": 0.0006081571292273444,
+      "effective_inertia_free_other_dofs_kg_m2": 0.0006008522361367774,
+      "damping_nms_rad": 0.001,
+      "armature_kg_m2": 5e-05,
+      "frictionloss_nm": 0.0,
+      "gear": 1.0,
+      "ctrl_limited": true,
+      "ctrl_range": [
+        -1.0,
+        1.0
+      ],
+      "force_limited": true,
+      "actuator_force_range": [
+        -1.0,
+        1.0
+      ],
+      "joint_torque_range_from_actuator_nm": [
+        -1.0,
+        1.0
+      ],
+      "controller_torque_limit_nm": [
+        -0.2,
+        0.2
+      ],
+      "local_poles_real_imag": [
+        [
+          -1.4972477956261274,
+          0.0
+        ],
+        [
+          0.9966953025220217,
+          0.0
+        ]
+      ],
+      "local_spectral_radius": 1.4972477956261274,
+      "local_stable": false
+    },
+    "fr": {
+      "body_mass_kg": 0.22,
+      "body_principal_inertia_kg_m2": [
+        0.00010213500000000001,
+        0.00010213500000000001,
+        0.00011979
+      ],
+      "body_inertia_orientation_wxyz": [
+        0.7071067811865476,
+        -0.7071067811865476,
+        0.0,
+        0.0
+      ],
+      "joint_axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "joint_mass_matrix_diagonal_kg_m2": 0.0006081571292273444,
+      "effective_inertia_free_other_dofs_kg_m2": 0.0006008522361367769,
+      "damping_nms_rad": 0.001,
+      "armature_kg_m2": 5e-05,
+      "frictionloss_nm": 0.0,
+      "gear": 1.0,
+      "ctrl_limited": true,
+      "ctrl_range": [
+        -1.0,
+        1.0
+      ],
+      "force_limited": true,
+      "actuator_force_range": [
+        -1.0,
+        1.0
+      ],
+      "joint_torque_range_from_actuator_nm": [
+        -1.0,
+        1.0
+      ],
+      "controller_torque_limit_nm": [
+        -0.2,
+        0.2
+      ],
+      "local_poles_real_imag": [
+        [
+          -1.4972477956261296,
+          0.0
+        ],
+        [
+          0.9966953025220217,
+          0.0
+        ]
+      ],
+      "local_spectral_radius": 1.4972477956261296,
+      "local_stable": false
+    },
+    "rl": {
+      "body_mass_kg": 0.22,
+      "body_principal_inertia_kg_m2": [
+        0.00010213500000000001,
+        0.00010213500000000001,
+        0.00011979
+      ],
+      "body_inertia_orientation_wxyz": [
+        0.7071067811865476,
+        -0.7071067811865476,
+        0.0,
+        0.0
+      ],
+      "joint_axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "joint_mass_matrix_diagonal_kg_m2": 0.0006081571292273388,
+      "effective_inertia_free_other_dofs_kg_m2": 0.0006008522361367705,
+      "damping_nms_rad": 0.001,
+      "armature_kg_m2": 5e-05,
+      "frictionloss_nm": 0.0,
+      "gear": 1.0,
+      "ctrl_limited": true,
+      "ctrl_range": [
+        -1.0,
+        1.0
+      ],
+      "force_limited": true,
+      "actuator_force_range": [
+        -1.0,
+        1.0
+      ],
+      "joint_torque_range_from_actuator_nm": [
+        -1.0,
+        1.0
+      ],
+      "controller_torque_limit_nm": [
+        -0.2,
+        0.2
+      ],
+      "local_poles_real_imag": [
+        [
+          -1.4972477956261558,
+          0.0
+        ],
+        [
+          0.9966953025220217,
+          0.0
+        ]
+      ],
+      "local_spectral_radius": 1.4972477956261558,
+      "local_stable": false
+    },
+    "rr": {
+      "body_mass_kg": 0.22,
+      "body_principal_inertia_kg_m2": [
+        0.00010213500000000001,
+        0.00010213500000000001,
+        0.00011979
+      ],
+      "body_inertia_orientation_wxyz": [
+        0.7071067811865476,
+        -0.7071067811865476,
+        0.0,
+        0.0
+      ],
+      "joint_axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "joint_mass_matrix_diagonal_kg_m2": 0.0006081571292273388,
+      "effective_inertia_free_other_dofs_kg_m2": 0.0006008522361367709,
+      "damping_nms_rad": 0.001,
+      "armature_kg_m2": 5e-05,
+      "frictionloss_nm": 0.0,
+      "gear": 1.0,
+      "ctrl_limited": true,
+      "ctrl_range": [
+        -1.0,
+        1.0
+      ],
+      "force_limited": true,
+      "actuator_force_range": [
+        -1.0,
+        1.0
+      ],
+      "joint_torque_range_from_actuator_nm": [
+        -1.0,
+        1.0
+      ],
+      "controller_torque_limit_nm": [
+        -0.2,
+        0.2
+      ],
+      "local_poles_real_imag": [
+        [
+          -1.497247795626154,
+          0.0
+        ],
+        [
+          0.9966953025220217,
+          0.0
+        ]
+      ],
+      "local_spectral_radius": 1.497247795626154,
+      "local_stable": false
+    }
+  }
+}

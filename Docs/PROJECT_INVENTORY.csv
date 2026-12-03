@@ -1,0 +1,402 @@
+path,bytes,classification
+.gitignore,130,development required
+.graphifyignore,197,development required
+.mcp.json,0,unknown
+AGENTS.md,3840,documentation
+AI/ARCHITECTURE.md,1140,documentation
+AI/Archive/AGENTS_legacy.md,63524,documentation
+AI/Archive/ARCHITECTURE_legacy.md,39858,documentation
+AI/Archive/DECISIONS_legacy.md,5652,documentation
+AI/Archive/HANDOFF_legacy.md,16371,documentation
+AI/Archive/PROJECT_legacy.md,29722,documentation
+AI/Archive/STATE_legacy.md,49465,documentation
+AI/Archive/TASKS_legacy.md,13850,documentation
+AI/Archive/TEST_PLAN_legacy.md,13062,documentation
+AI/DECISIONS.md,1929,documentation
+AI/HANDOFF.md,4103,documentation
+AI/PLUGINS.md,574,documentation
+AI/PROJECT.md,721,documentation
+AI/STATE.md,3305,documentation
+AI/TASKS.md,2396,documentation
+AI/TEST_PLAN.md,1259,documentation
+AI_MEMORY/README.md,494,documentation
+CHANGELOG.md,829,documentation
+CLAUDE.md,43013,documentation
+Docs/Architecture/CONTROL_SYSTEM.md,1419,documentation
+Docs/Architecture/DATA_FLOW.md,1102,documentation
+Docs/Architecture/DEPENDENCIES.md,1556,documentation
+Docs/Architecture/README.md,662,documentation
+Docs/Architecture/RELEASE_WORKFLOWS.md,1500,documentation
+Docs/Architecture/ROS2_GRAPH.md,1128,documentation
+Docs/Architecture/STATE_MACHINE.md,1662,documentation
+Docs/Architecture/SYSTEM_ARCHITECTURE.md,1374,documentation
+Docs/B45_20_MOTOR_ANALYSIS.md,7937,documentation
+Docs/B45_31_7_ISOLATED_MOTOR.md,6854,documentation
+Docs/B45_40_MOTOR_200HZ.md,7114,documentation
+Docs/CONTROL_THEORY.md,10988,documentation
+Docs/COORDINATE_SYSTEM.md,1129,documentation
+Docs/INSTALLATION.md,1919,documentation
+Docs/KINEMATICS.md,4756,documentation
+Docs/PROJECT_AUDIT.md,3311,documentation
+Docs/PROJECT_INVENTORY.csv,521674,documentation
+Docs/REQUIREMENTS.md,1833,documentation
+Docs/ROBOT_SPEC.md,5149,documentation
+Docs/ROS2_TOPICS.md,6432,documentation
+Docs/TECHNICAL_V1.md,3463,documentation
+Docs/USER_GUIDE.md,2296,documentation
+Khung.md,5042,documentation
+Program/ROS2/ros2_ws/src/agv_bringup/CMakeLists.txt,178,build/runtime required
+Program/ROS2/ros2_ws/src/agv_bringup/config/settling.yaml,235,build/runtime required
+Program/ROS2/ros2_ws/src/agv_bringup/launch/master.launch.py,2463,build/runtime required
+Program/ROS2/ros2_ws/src/agv_bringup/launch/phase05.launch.py,4607,build/runtime required
+Program/ROS2/ros2_ws/src/agv_bringup/package.xml,715,build/runtime required
+Program/ROS2/ros2_ws/src/agv_controller/CMakeLists.txt,3576,build/runtime required
+Program/ROS2/ros2_ws/src/agv_controller/config/pid.yaml,1265,build/runtime required
+Program/ROS2/ros2_ws/src/agv_controller/include/agv_controller/encoder_timing.hpp,1729,build/runtime required
+Program/ROS2/ros2_ws/src/agv_controller/include/agv_controller/motor_control_logic.hpp,3027,build/runtime required
+Program/ROS2/ros2_ws/src/agv_controller/include/agv_controller/pid_controller.hpp,2071,build/runtime required
+Program/ROS2/ros2_ws/src/agv_controller/include/agv_controller/torque_model_limits.hpp,374,build/runtime required
+Program/ROS2/ros2_ws/src/agv_controller/include/agv_controller/wheel_pid_manager.hpp,2904,build/runtime required
+Program/ROS2/ros2_ws/src/agv_controller/launch/motor_controller.launch.py,1346,build/runtime required
+Program/ROS2/ros2_ws/src/agv_controller/package.xml,1251,build/runtime required
+Program/ROS2/ros2_ws/src/agv_controller/scripts/pose_controller_node.py,4683,build/runtime required
+Program/ROS2/ros2_ws/src/agv_controller/src/motor_control_logic.cpp,6556,build/runtime required
+Program/ROS2/ros2_ws/src/agv_controller/src/motor_controller_node.cpp,16681,build/runtime required
+Program/ROS2/ros2_ws/src/agv_controller/src/pid_controller.cpp,5109,build/runtime required
+Program/ROS2/ros2_ws/src/agv_controller/src/torque_model_limits.cpp,2843,build/runtime required
+Program/ROS2/ros2_ws/src/agv_controller/src/wheel_pid_config_yaml.cpp,3641,build/runtime required
+Program/ROS2/ros2_ws/src/agv_controller/src/wheel_pid_manager.cpp,4484,build/runtime required
+Program/ROS2/ros2_ws/src/agv_controller/test/test_encoder_timing.cpp,577,test required
+Program/ROS2/ros2_ws/src/agv_controller/test/test_motor_control_logic.cpp,6999,test required
+Program/ROS2/ros2_ws/src/agv_controller/test/test_motor_node_ros.launch.py,8898,test required
+Program/ROS2/ros2_ws/src/agv_controller/test/test_pid_controller.cpp,5497,test required
+Program/ROS2/ros2_ws/src/agv_controller/test/test_wheel_pid_config.cpp,4113,test required
+Program/ROS2/ros2_ws/src/agv_controller/test/test_wheel_pid_manager.cpp,6543,test required
+Program/ROS2/ros2_ws/src/agv_description/CMakeLists.txt,175,build/runtime required
+Program/ROS2/ros2_ws/src/agv_description/config/robot.yaml,571,build/runtime required
+Program/ROS2/ros2_ws/src/agv_description/package.xml,426,build/runtime required
+Program/ROS2/ros2_ws/src/agv_kinematics/CMakeLists.txt,2623,build/runtime required
+Program/ROS2/ros2_ws/src/agv_kinematics/config/kinematics.yaml,89,build/runtime required
+Program/ROS2/ros2_ws/src/agv_kinematics/include/agv_kinematics/mecanum_kinematics.hpp,1856,build/runtime required
+Program/ROS2/ros2_ws/src/agv_kinematics/include/agv_kinematics/node_logic.hpp,940,build/runtime required
+Program/ROS2/ros2_ws/src/agv_kinematics/launch/kinematics.launch.py,1135,build/runtime required
+Program/ROS2/ros2_ws/src/agv_kinematics/package.xml,985,build/runtime required
+Program/ROS2/ros2_ws/src/agv_kinematics/src/agv_kinematics_node.cpp,4803,build/runtime required
+Program/ROS2/ros2_ws/src/agv_kinematics/src/mecanum_kinematics.cpp,3494,build/runtime required
+Program/ROS2/ros2_ws/src/agv_kinematics/src/node_logic.cpp,2091,build/runtime required
+Program/ROS2/ros2_ws/src/agv_kinematics/src/robot_geometry_yaml.cpp,1357,build/runtime required
+Program/ROS2/ros2_ws/src/agv_kinematics/test/README.md,1554,test required
+Program/ROS2/ros2_ws/src/agv_kinematics/test/test_forward.cpp,4808,test required
+Program/ROS2/ros2_ws/src/agv_kinematics/test/test_geometry_yaml.cpp,1084,test required
+Program/ROS2/ros2_ws/src/agv_kinematics/test/test_inverse.cpp,3773,test required
+Program/ROS2/ros2_ws/src/agv_kinematics/test/test_node_logic.cpp,3058,test required
+Program/ROS2/ros2_ws/src/agv_kinematics/test/test_node_ros.launch.py,4542,test required
+Program/ROS2/ros2_ws/src/agv_mujoco_bridge/README.md,5891,documentation
+Program/ROS2/ros2_ws/src/agv_mujoco_bridge/agv_mujoco_bridge/__init__.py,0,build/runtime required
+Program/ROS2/ros2_ws/src/agv_mujoco_bridge/agv_mujoco_bridge/actuator_contract.py,3107,build/runtime required
+Program/ROS2/ros2_ws/src/agv_mujoco_bridge/agv_mujoco_bridge/bridge_node.py,23401,build/runtime required
+Program/ROS2/ros2_ws/src/agv_mujoco_bridge/agv_mujoco_bridge/debug_csv.py,7373,build/runtime required
+Program/ROS2/ros2_ws/src/agv_mujoco_bridge/agv_mujoco_bridge/viewer_process.py,2032,build/runtime required
+Program/ROS2/ros2_ws/src/agv_mujoco_bridge/config/simulation.yaml,225,build/runtime required
+Program/ROS2/ros2_ws/src/agv_mujoco_bridge/launch/bridge.launch.py,1284,build/runtime required
+Program/ROS2/ros2_ws/src/agv_mujoco_bridge/package.xml,975,build/runtime required
+Program/ROS2/ros2_ws/src/agv_mujoco_bridge/resource/agv_mujoco_bridge,0,build/runtime required
+Program/ROS2/ros2_ws/src/agv_mujoco_bridge/setup.cfg,103,build/runtime required
+Program/ROS2/ros2_ws/src/agv_mujoco_bridge/setup.py,863,build/runtime required
+Program/ROS2/ros2_ws/src/agv_mujoco_bridge/test/test_actuator_contract.py,2948,test required
+Program/ROS2/ros2_ws/src/agv_mujoco_bridge/test/test_bridge_ros_integration.py,4710,test required
+Program/ROS2/ros2_ws/src/agv_mujoco_bridge/test/test_debug_csv.py,1930,test required
+Program/ROS2/ros2_ws/src/agv_odometry/CMakeLists.txt,186,build/runtime required
+Program/ROS2/ros2_ws/src/agv_odometry/package.xml,652,build/runtime required
+Program/ROS2/ros2_ws/src/agv_odometry/scripts/odometry_node.py,4355,build/runtime required
+Program/ROS2/ros2_ws/src/agv_trajectory/agv_trajectory/__init__.py,0,build/runtime required
+Program/ROS2/ros2_ws/src/agv_trajectory/agv_trajectory/control_center.py,46496,build/runtime required
+Program/ROS2/ros2_ws/src/agv_trajectory/agv_trajectory/planning.py,3715,build/runtime required
+Program/ROS2/ros2_ws/src/agv_trajectory/agv_trajectory/serial_monitor.py,11649,build/runtime required
+Program/ROS2/ros2_ws/src/agv_trajectory/agv_trajectory/web/index.html,43949,runtime required
+Program/ROS2/ros2_ws/src/agv_trajectory/package.xml,795,build/runtime required
+Program/ROS2/ros2_ws/src/agv_trajectory/resource/agv_trajectory,0,build/runtime required
+Program/ROS2/ros2_ws/src/agv_trajectory/setup.cfg,97,build/runtime required
+Program/ROS2/ros2_ws/src/agv_trajectory/setup.py,757,build/runtime required
+Program/Simulation/MuJoCo/meshes/cad_body_0.stl,7250084,runtime required
+Program/Simulation/MuJoCo/meshes/cad_body_1.stl,7250084,runtime required
+Program/Simulation/MuJoCo/meshes/cad_body_2.stl,7250084,runtime required
+Program/Simulation/MuJoCo/meshes/cad_body_3.stl,6575134,runtime required
+Program/Simulation/MuJoCo/meshes/cover_01.stl,189684,runtime required
+Program/Simulation/MuJoCo/meshes/cover_02.stl,189684,runtime required
+Program/Simulation/MuJoCo/meshes/cover_03.stl,152684,runtime required
+Program/Simulation/MuJoCo/meshes/cover_04.stl,203684,runtime required
+Program/Simulation/MuJoCo/models/environment.xml,4036,runtime required
+Program/Simulation/MuJoCo/models/robot.xml,31391,runtime required
+Program/Simulation/MuJoCo/models/robot_torque.xml,31388,runtime required
+Program/Simulation/MuJoCo/models/world.xml,467,runtime required
+Program/Simulation/MuJoCo/models/world_torque.xml,474,runtime required
+Program/Simulation/MuJoCo/models/world_torque_1ms.xml,476,runtime required
+Program/Simulation/MuJoCo/scripts/analyze_isolated_stability.py,5163,runtime required
+Program/Simulation/MuJoCo/scripts/analyze_motor_debug.py,6494,runtime required
+Program/Simulation/MuJoCo/scripts/generate_model.py,1602,runtime required
+Program/Simulation/MuJoCo/scripts/inspect_motor_dynamics.py,4663,runtime required
+Program/Simulation/MuJoCo/scripts/isolated_pid_shim.cpp,1028,runtime required
+Program/Simulation/MuJoCo/scripts/measure_motor_rates.py,6010,runtime required
+Program/Simulation/MuJoCo/scripts/parse_logs.py,3823,runtime required
+Program/Simulation/MuJoCo/scripts/prepare_b45_40_config.py,1007,runtime required
+Program/Simulation/MuJoCo/scripts/prepare_b45_controls.py,2128,runtime required
+Program/Simulation/MuJoCo/scripts/run_simulation.py,8668,runtime required
+Program/Simulation/MuJoCo/scripts/test_isolated_motor.py,15001,runtime required
+Program/Simulation/MuJoCo/scripts/test_torque_actuator.py,8156,runtime required
+README.md,20544,documentation
+RELEASE_REPORT.md,4389,documentation
+Tests/Automation/README.md,4727,test required
+Tests/Automation/check_domain.py,488,test required
+Tests/Automation/common.py,4530,test required
+Tests/Automation/connection_test.py,9938,test required
+Tests/Automation/generate_report.py,3137,test required
+Tests/Automation/master_probe.py,2007,test required
+Tests/Automation/master_tests.py,7909,test required
+Tests/Automation/metrics.py,9052,test required
+Tests/Automation/motor_worker.py,13205,test required
+Tests/Automation/run_all.py,856,test required
+Tests/Automation/run_motor_pid.py,27117,test required
+Tests/Automation/run_odometry.py,189,test required
+Tests/Automation/run_pose.py,183,test required
+Tests/Automation/run_system.py,190,test required
+Tests/Automation/run_trajectory.py,200,test required
+Tests/Automation/trajectory_suite.py,9295,test required
+Tests/CSV/simulation_1796051546532536989.csv,1352896,historical data
+Tests/CSV/simulation_1796051896234843031.csv,1352896,historical data
+Tests/CSV/simulation_1796052339469796845.csv,242760,historical data
+Tests/CSV/simulation_1796052395222745844.csv,240858,historical data
+Tests/CSV/simulation_1796052420622377528.csv,242171,historical data
+Tests/CSV/simulation_1796052443273325575.csv,242035,historical data
+Tests/CSV/simulation_1796052759425021352.csv,245537,historical data
+Tests/CSV/simulation_1796052782390533973.csv,252485,historical data
+Tests/CSV/simulation_1796052816245394981.csv,248755,historical data
+Tests/CSV/simulation_1796052840052589007.csv,249421,historical data
+Tests/CSV/simulation_1796052863040429176.csv,246567,historical data
+Tests/CSV/simulation_1796052886026232304.csv,247714,historical data
+Tests/Results/b45_31_7_isolated_final/P1.csv,709671,historical data
+Tests/Results/b45_31_7_isolated_final/P2.csv,706361,historical data
+Tests/Results/b45_31_7_isolated_final/P3.csv,558167,historical data
+Tests/Results/b45_31_7_isolated_final/PI.csv,642940,historical data
+Tests/Results/b45_31_7_isolated_final/response.png,121304,historical data
+Tests/Results/b45_31_7_isolated_final/spectrum.png,37722,historical data
+Tests/Results/b45_31_7_isolated_final/summary.json,2636,historical data
+Tests/Results/b45_31_7_isolated_run2/P1.csv,709671,historical data
+Tests/Results/b45_31_7_isolated_run2/P2.csv,706361,historical data
+Tests/Results/b45_31_7_isolated_run2/P3.csv,558167,historical data
+Tests/Results/b45_31_7_isolated_run2/PI.csv,642940,historical data
+Tests/Results/b45_31_7_isolated_run3/P1.csv,709671,historical data
+Tests/Results/b45_31_7_isolated_run3/P2.csv,706361,historical data
+Tests/Results/b45_31_7_isolated_run3/P3.csv,558167,historical data
+Tests/Results/b45_31_7_isolated_run3/PI.csv,642940,historical data
+Tests/Results/b45_31_7_isolated_run3/response.png,121304,historical data
+Tests/Results/b45_31_7_isolated_run3/summary.json,2636,historical data
+Tests/Results/b45_31_7_model.json,5583,historical data
+Tests/Results/b45_31_7_model_final.json,5583,historical data
+Tests/Results/b45_34_delay1/PI4.csv,903885,historical data
+Tests/Results/b45_34_delay1/PI5.csv,707786,historical data
+Tests/Results/b45_34_delay1/PI6.csv,703268,historical data
+Tests/Results/b45_34_delay1/PI7.csv,704904,historical data
+Tests/Results/b45_34_delay1/response.png,550507,historical data
+Tests/Results/b45_34_delay1/spectrum.png,41178,historical data
+Tests/Results/b45_34_delay1/summary.json,2734,historical data
+Tests/Results/b45_34_pi4_pi7/PI4.csv,797887,historical data
+Tests/Results/b45_34_pi4_pi7/PI5.csv,796260,historical data
+Tests/Results/b45_34_pi4_pi7/PI6.csv,795643,historical data
+Tests/Results/b45_34_pi4_pi7/PI7.csv,793844,historical data
+Tests/Results/b45_34_pi4_pi7/response.png,62008,historical data
+Tests/Results/b45_34_pi4_pi7/spectrum.png,31446,historical data
+Tests/Results/b45_34_pi4_pi7/summary.json,2743,historical data
+Tests/Results/b45_34_stability.json,2678,historical data
+Tests/Results/b45_40_0ms/G02.csv,2465309,historical data
+Tests/Results/b45_40_0ms/G04.csv,2462032,historical data
+Tests/Results/b45_40_0ms/G05.csv,2465841,historical data
+Tests/Results/b45_40_0ms/G075.csv,2463073,historical data
+Tests/Results/b45_40_0ms/G10.csv,2462968,historical data
+Tests/Results/b45_40_0ms/G15.csv,2461139,historical data
+Tests/Results/b45_40_0ms/response.png,75304,historical data
+Tests/Results/b45_40_0ms/spectrum.png,36936,historical data
+Tests/Results/b45_40_0ms/summary.json,4197,historical data
+Tests/Results/b45_40_10ms/G02.csv,2463184,historical data
+Tests/Results/b45_40_10ms/G04.csv,2460927,historical data
+Tests/Results/b45_40_10ms/G05.csv,2464131,historical data
+Tests/Results/b45_40_10ms/G075.csv,2341164,historical data
+Tests/Results/b45_40_10ms/G10.csv,2090126,historical data
+Tests/Results/b45_40_10ms/G15.csv,1999237,historical data
+Tests/Results/b45_40_10ms/response.png,591792,historical data
+Tests/Results/b45_40_10ms/spectrum.png,45786,historical data
+Tests/Results/b45_40_10ms/summary.json,4173,historical data
+Tests/Results/b45_40_5ms/G02.csv,2464821,historical data
+Tests/Results/b45_40_5ms/G04.csv,2461414,historical data
+Tests/Results/b45_40_5ms/G05.csv,2465512,historical data
+Tests/Results/b45_40_5ms/G075.csv,2461532,historical data
+Tests/Results/b45_40_5ms/G10.csv,2460226,historical data
+Tests/Results/b45_40_5ms/G15.csv,2067015,historical data
+Tests/Results/b45_40_5ms/response.png,168373,historical data
+Tests/Results/b45_40_5ms/spectrum.png,38729,historical data
+Tests/Results/b45_40_5ms/summary.json,4228,historical data
+Tests/Results/b45_40_comparison.csv,3793,historical data
+Tests/Results/b45_40_pi9.yaml,977,historical data
+Tests/Results/b45_40_stability.json,5278,historical data
+Tests/Results/dashboard_evaluation.md,4647,historical data
+Tests/Unit/test_batch_automation.py,5946,test required
+Tests/Unit/test_bridge_topic_timing.py,1323,test required
+Tests/Unit/test_connection_test.py,1980,test required
+Tests/Unit/test_isolated_motor_experiment.py,5426,test required
+Tests/Unit/test_master_demo_core.py,2537,test required
+Tests/Unit/test_serial_monitor.py,4162,test required
+Tests/Unit/test_trajectory_suite.py,2786,test required
+Tests/Unit/test_viewer_snapshot.py,2020,test required
+VERSION,12,runtime required
+graphify-out/.graphify_analysis.json,78054,generated artifact
+graphify-out/.graphify_build.json,19,generated artifact
+graphify-out/.graphify_build_state.json,406,generated artifact
+graphify-out/.graphify_labels.json,4,generated artifact
+graphify-out/.graphify_labels.json.sig,1316,generated artifact
+graphify-out/.graphify_labels.pending.json,1493,generated artifact
+graphify-out/.graphify_partition_cache.json,72925,generated artifact
+graphify-out/.graphify_root,1,generated artifact
+graphify-out/GRAPH_REPORT.md,10855,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/00073f75a190f72fbc94318ef991673e5008773918923328ef538236b20d35a4.json,61145,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/00ac5e0248ba2451ed7e3ec91f7201397582376d732ca6c0ab57fd366dcf8f3e.json,12971,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/01da91a1143c7fbaf5a4ba264aa22f068cefa8aec430c8e5db6dd5cf45e2ef13.json,23747,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/04471047aa63a4bf6b58e5d8d21491c2f918f8fd5e0768cfacd7ccdac5d3c7b9.json,148906,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/04853a2359e75ba4945e9344ab2ada84141a560eaee812068ac93a87a25a8f7f.json,14746,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/04924e0279840fc85ff736c972d608e64e7e8d87acbc7381cad44c97b9d54f5b.json,122816,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/04f69bcbbc40f62fdcb426f978f39be24c57fd6d23ca4fba99dc950d89a44b54.json,10586,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/06b0f6f38959f6804546bf84b702e93afa2c90d16134b6f20309a3eeecb3e0bb.json,72512,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/0709499c55c018f9ece3d2fe5e63f80c717ad00624b8e61d4c5d7f3521c86252.json,7467,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/075c42cf18618c23214c1eb193ff3f7a28ff5cc5ad694a7f12b3e22b491f208c.json,113341,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/088e4b44f638bb00dd9ac05726ac9182d627bfb40cee1a0c8ce18df757c8fcd9.json,25012,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/09be3f8a2e5e4ee4cd974d118916aa15abf9f2ab2b3a655c7cd32d711f21d725.json,15057,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/0ae3616de2be724da3b4225d79b096e5900d47bdc2a680d4c798c088810d774f.json,27391,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/0ecda0ad69e202da5faa82f0c7eb904d967f969216d1fec3d03bd31e62cee1e3.json,41688,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/0f1028a04da4c0ace4664a45449b936bb8284a6de861e1cbc19eb469b7bead8d.json,70782,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/15c3e5947985a55a5ac28ecdb34e814b4a8508d4dfab01c66b99ed7ae2141874.json,6728,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/167e510585848928cd68ec7ec0b86e8286f2e37429bca78848a6289fd3523244.json,167668,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/190870aa5b73e413881e8c0c33b23eec0837b4ebecc47ea72cd3873bb073f06a.json,26129,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/19e0f2d5395c78f1010057bd64fd6598f80675e3a79674d9d326f2753e79eaff.json,36781,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/2015133b9a26dec38652e5f223b68655433ebcc584171de02c49c6ae809974b5.json,11959,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/212d236956edea8e7c94a80d958014811a0e44942094ca7c4b59a80009a3aeb2.json,22430,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/21a21b60d299327bab8cfd291627a80ceeba167f422983c56155226d8a2c3020.json,36343,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/22a9ca5a48faa232676a13ca4c5b2075a9356c39ce025dec83434f676e23c5ca.json,34148,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/256d358a79096394c8d65b65bfb07a4672ff4e7af1fcb1ef6bc9845b2b6b1a14.json,2943,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/2689513fd334f0f2ca3e50b673697c9b959ccefc966fd739fb6240af26bee189.json,16776,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/271a9927dbcc1e0528321565968ee061ce494ce67f7f0090d914bac121b66cc7.json,4713,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/2883788bcd19cb2608f4e511d9770f15e03e941917926a7d1d52af8b06cc69c8.json,61975,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/2aae237aac2bf7e78522bf7c3fa11e2c8773dac4157aa882d16922b5e1d3445c.json,1039,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/2b068626d0e2e874333f033f80d747125cbdaa59ff7c8a3551a201b7290a095a.json,286,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/2d2d28056b2a1276bca8f829337017d7c975a274369c633dd25f07fd1a684057.json,19023,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/2ec9de893512d0261ba8cc481deac76df192c5a64d34e60748dbb6383d24f8e0.json,25841,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/2f11c81bc4e8073ca2a95e0b81049ab2afc3711dc53807a572e0c460b2c1f5d4.json,48835,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/3099faf5add5e3db03fd2a98aff6c0658b164f1a394af1e3bc310f70501201d2.json,19600,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/326b7ab912b5eec4ad21bead10727c090e2a7be0503e73263c9e9a8f0a0a4d24.json,7450,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/329f309030aef19a3548348f77792f994e922c01a0c3977c472fc1c38098b971.json,29411,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/35bdd4de21c9b6408b42fb7222d99874325b857d1d617c4eb34073c2a1fdd31c.json,7849,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/3bc5994c0abcf6088eedff898c98446e8b7d372f76ecf618dcc799895bb48560.json,25379,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/3bf810687a1437296afabde0f452fc7844a2bc1df1b20c5c66ae7a798a07471c.json,742,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/3d0e1bf1fd571f72daa41f6dd56ee915808cc8836ef8564cd6bc8791458e0498.json,11433,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/3dcd3d42e4a5dc17b856ad8d0b977ac3da3bc27e8065f42404b19018c1ca0aaa.json,27582,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/3ec2dff147630cf2828251a643e7af30caf9f3012455ce5a9ed61b1e13c2bcb6.json,17462,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/3fd7cbf34b6c67b3d5db957aaa7c23d2e8317a47b7320c0b3f2bb38eb6e3cefd.json,22857,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/40963731ffd21d7b6ecc20ce9cbcb8d827ab001f5a00391fa12f98d07f84b36a.json,68,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/431a78b36b1dcc3c53e75dacc07f56752705d8046de13dfc8cfc6683449e32fc.json,37003,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/45dc20d91e9bcf4fd28ef1620b4220da21fbdbcdf602cd035d04d4a6e04429f2.json,24967,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/473209af509921942640300ec25f70ce99f82e0e1a4d089478db7fbe77915fca.json,2194,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/48f74f9f966ed72c61ead8eac582caddeb2d38608da68506bb0209725f825fe9.json,33780,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/498f546576c3911989133bee62c17f2a3e771d329373a6f1725b6420920549f9.json,185271,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/4ef21fb4645384e0f22785f2c774c2eb8197b158e4104a1cb6139d93e67c8347.json,27615,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/53ee263ab474af6c7d5095912586a867b0c31574ac6027b691f1d1f553fcdccb.json,4489,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/54b4ef918cb1e6d7605d2f04912a57a61eaaf321cc1f7149f5049ebd014cdded.json,22544,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/55e7d99d4bb73d3e47fe6af21e3d274f411b106986269684d4a8c09f68d2735a.json,22298,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/5753ca4f48325fe107a92b3116167b9055ac38b171a7dd5a8053040249e00dc1.json,13847,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/5e20b8ac980a2fdd1e8adec6536863e22edf7f66f6fb52ca8775282f2b83168a.json,17141,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/5fe8dbc5cf77cc5f670732e896e0c812e0aabfe267f4edba4df3f4db353cd9f2.json,185271,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/6267cad0250969b7ad7a388e7693a39169273a682a013dda0ba78d7d8751cf45.json,27292,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/63658cd79fb65696c02864de23dd795a5885064cf7c8088fe15dd7d841fb2d79.json,55573,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/6405ac2d39b3625c85fc282ba538a2dd2a32eda51f999f31b31e5ca00381b729.json,167668,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/692cd0867c71e2662a75e8717b691a3188e4b18bedf3a18bc8255b8234725b1e.json,29411,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/699b57de52db99db67c0bb50d67fc02b4066811f5c8e2a6efd98989212939790.json,14228,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/6a05d855d6bffc97678efa2ae72498a650b889e4ea2b97e5ec111799c9cf8341.json,68727,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/6abdb5ec4dbe485916015a1066b54319e464dcf696bc2bea0aaba5841d3e3787.json,74,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/6b964021633199f55916d13cc680a97111d493da831762219827727a1f5f0c57.json,74,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/6df0c8275e828d3df83cc9d17a750d56516b346dbe287d1e273ffe070a12373f.json,65025,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/6ea74743ec32677a1b0946daf088e6391d6f2fd7632d03dd3b119fc40fa25dfa.json,25182,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/747b9defe7cb1f35919826f35000827ddb982c58515bb7e80feacd10ff3995ef.json,1849,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/75a1eb0fbf1ed981d9575080fff8aaba19e71b4c53349229346b3e250778e659.json,20479,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/77264ea29e583c91267f83392efcfcc58c9c2d1ce771b29257085f1f809693a2.json,7117,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/7826505b5eb97cd76a75f1acb69f5bc7825f613e182b7958cb32aecd0735dd0b.json,298,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/7abc178ca50a297a9754389ae8c344548dc79db8d763400badd2d3cb086222d4.json,10980,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/7be6fd41eda8f76a6b8e9c95b4c790f0206808ed0d29f7ce90487da24834fd83.json,52445,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/7c203ca601d806b28403b97799109da4dfea6f058df8ea0730db8ddf78862a53.json,7486,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/7caf4f1fbb4e94b96f291c2af6c044a637773305304c2ba945af38263779babc.json,58346,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/80f8f69b87572022de4e034326ec285e8c673e1aac3fde5c5bda8f03f1e771e6.json,50390,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/8169c0b49171619cbc3050d89f08b6f9c50b8246b4f23ce9a9e4ce2aebf901ad.json,15668,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/820da4ad3ca70256a854fc4efa5beddef28eafcfc8787a0a0a38055023edbc04.json,62872,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/82ae067d6ff7d0a46b14f99a3867282dcd0802023a3962c531c442298b9914e7.json,752,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/88df10b19b84e6e521364e72a62618d43108048d1972c17c059d1467d10f7267.json,12763,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/894ef0b163173be39b1c5669bd313f5cefb13103c2b7b40f5486182418c5fb18.json,34146,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/8a31cb37e7f7dbcf52ef3969b59bb38cd485f41eb5143a34744bb613d045f22f.json,8696,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/8a86ab5c73095887f1ddb997cda5d60853322b4ef98e80c23dee9eb85425f27d.json,762,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/8daf613f439c4c597bb38c5a842e2ca40b160698851f2a7f3a1c790e9258925d.json,40740,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/8dce0207087687b1323c3947678f864624753ec8006b039d9201d59de8a76e9d.json,24913,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/90879087425341527a736c0afe21e3bc2e18e6202d2d46921a5ba12722a2a1cc.json,14039,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/90fc419f1cebd548a4564c3ddf6be421cdf0c9fc550fc50f2cb1d57cabef5c9e.json,48867,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/91eb2fcd1be8ff65ae86aa48b5825772d6c059281e8e8450192e58dab7147ef0.json,4192,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/946b2b03a62a5ccb980e1299b94899883dfcd7a49b44edd42f7b140266e7b9d1.json,7987,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/951523a0f6ef7ccf1e2e81290cdb7517d076f50fa5376fea29184c6bbe4249be.json,44994,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/968b162907c8a3005405484ae4ab400e5b0e89195ccd1322d0b6081ea54d87e9.json,37913,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/9932631d7cf7c504ed6505ecea203380e45839a2d784e528a706c8be55deb45e.json,5719,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/9b2526bb9224e095d73524e269a1fa6f918e090e5a5d48e8e56df19f2316bbab.json,24261,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/9c2322be0ace80f7c444e19ee9396644179ea507e76f5f950ccbe562832ea27e.json,42241,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/9e09b1fedaf3b50c0098fdb028695c5b0e57dd0afec878408d7985de324279f2.json,24480,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/a065e8bb46cc4d2fe70f95ccfe9ca9c88e9c0319f644a108a5bcfd0f41f020b8.json,19197,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/a21677f91d9c153019d30139dcce11c6c38accde26e4ddcbd4b12116fac270d9.json,18740,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/a60a70cdd4fbf64250d19239c92da9286140cfd2b7604371fdc8d6f6f0bcf3b3.json,129284,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/a79e4eb6d7b266eabca4806bc001c0c74d36cfdbe03f02eab619823a1b435f37.json,28004,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/a8a4fc42f7d7ee40e6465d9b494dadff7a8d5d93e922620414b9a971d9a85ce9.json,162030,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/aa52b81c88739bfe19ab16fa04acc99123bf16ccd70aacf68a63485cf2f5ee39.json,86982,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/addc8c60b58fd77c607a9a5d5580a61a18fb5bc4777bec070c9b5af138173852.json,26395,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/ae027818b2fbf09d2fbb88e85c76fcbd4c37db06d25d07d72a46c727ea2ffa38.json,3945,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/afa4f5e9f2a2e96f8a8c3142ce8a9eadc2be186675a3be11fa5632173f2a13f3.json,114093,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/afedb4af11336e891399491b09f23e53ce3d0c99136e114509e4b07c226315ba.json,21863,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/b0e5afa3a74022dc858575fe681e2984863abfeb2b420df76f9156f8489dbc81.json,39457,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/b59b4c6c4b33868e4104cabf4fda50f3e86c3daa3df1ec4738fead591d4a3b09.json,34083,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/b5bdb1f67a2a995cd1f6754518bacf4221d6d8fb60ddce9d6c1a7ed5b578b9f3.json,73395,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/b972c5722e282506dc86d69c815c7ca4428f32fde5b2d2517ee281fccaf9b84a.json,660,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/b9bbf5d03d055a36175fe2565791333e559933f88c548a607e89b6afa464cc81.json,44986,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/bbc158bf7842d032cb9780d7beaab19d6a51a7d839bdf042bf1f586abb232495.json,13741,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/bf3ee954fd1866eb08bbb40299c349dbaab230beeb55d625f63452c8c11a1fe1.json,12567,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/c08a70c5a1217ddfdab7931f129261526910c50089e7c0fa6167caedb3262813.json,22429,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/c17625bd543d952a68f74c7a26bef1f6be6bfb7ed387b2367ff840fe0a2b8b65.json,9192,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/c24eace9b210a902168346c1a4403c76222486896f0f98970790be0cc38b7c4f.json,24193,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/c46a635f7017b7582fbf9814cd34df0c1097c7d06c2552814ea106b71bd84568.json,26305,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/c4dce8e5ad3ea02a5bcfde0b45bcd9638bb55f09d3d1c1a53f8d9f2e9cecffc6.json,138622,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/c5255d17c10f043aa204c0b23dfb679003740bdd68af4df1380a5c8271145044.json,34985,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/c74c5fbdee90fcc7b51f4d489e759c327a5dc44dc82dd1c220ffe19fa562d2ba.json,13513,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/cc2958864eeda15607ddb4f05fb732f0a2e1b3c9789bf20944c12000580bac5d.json,34739,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/cca4ed601a45821193c0234ee40444dbd8a058e126e345b7f1ac521b879a6924.json,107687,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/cce8188a259fee6783afa9059d5e8fd59ca26e5d003266dc4c5fa9897de2e715.json,27459,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/cdc00e423e7282a1d0b483e224617f6f828f2bc696c8de4cf5214d1ae475a471.json,1967,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/cf989ca80ba8a0ce48f2a159137a8e3d76f5769de504a84f2e253e2c91c3dcf8.json,34147,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/d1179562eb72e6b19ba28999e5bd0eb4e72d82ba31a0b8b374b5fcbed38a6d8c.json,15267,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/d1f48baf7c44e32ddc2ab8533abded7045e81d193df58602ef06516224107b21.json,28572,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/d3dc0afd080374d79665d41f102cb422c3049bc1501ab7b83f6440655712d950.json,7603,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/d51cda01c4918742c8603743acb8ec00e60efcbc2b77dc5de079f05a8099dc6d.json,34328,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/d746cdd7591f4d20a0afc0e8ee5ff84652dc08b5b3e6f96e798c2d3d8f0b3631.json,25109,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/d9826c802fa9eeee22ecf96b013370e85038c340c04256a64360c4162d367f37.json,48835,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/de6fe73e7e950f32d39066c99f42ff4fe5561585e58eb9b5fc427f6851e663bb.json,36380,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/e32827d814923548a74842357be8872708c0651ba29093c1058cf031134ff7f7.json,732,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/e5466fcf0e29befa0f62fab80400bb3bc9231eb31d0ff4b44e64ef08a493b842.json,74524,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/eb63c1f39c7e94e7ba02a72c3a2fdfcf89c427d4d4a4afa1466d41dc84301729.json,113044,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/ef5d8726f3f9ab32475bf5df176e00171ba8ea57d53f5137049714a36f22ae29.json,24480,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/f1b79bc90c3019bc79a726ac1ea5cd0abd21e7c5ceb12d7d9bc05e8e09ac534f.json,13776,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/f1d64ecf16e979173778ddea549a5962caf602f31d43e7ab43772835465536de.json,36788,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/f3408f1fe5718ef51617cf8043e66793ad3d7a1b1e0676651901f3ce066b0a09.json,54532,generated artifact
+graphify-out/cache/ast/v0.9.122-s58-g8e49138c4a55/fabeed1c1efd87e7e30ef3fa4bc6deaaa0d023a82934db518e3410aebae78b75.json,6696,generated artifact
+graphify-out/cache/last_query_stamp,18,generated artifact
+graphify-out/cache/stat-index.json,34809,generated artifact
+graphify-out/graph.html,1037669,generated artifact
+graphify-out/graph.json,1097638,generated artifact
+graphify-out/manifest.json,30300,generated artifact
+run_agv.py,6878,runtime required

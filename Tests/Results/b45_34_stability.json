@@ -1,0 +1,100 @@
+{
+  "mujoco_version": "4.0.1",
+  "physics_dt_s": 0.002,
+  "pid_dt_s": 0.01,
+  "isolated_effective_inertia_kg_m2": 0.0006027668684463835,
+  "method": "Centered finite differences of MuJoCo mj_step at stationary zero-velocity contact-free equilibrium; 5 physics steps and zero-order hold; unsaturated production PI, no transport jitter; linearization is local.",
+  "integrator_enum": 3,
+  "limits_kp": {
+    "ki_0.0": {
+      "zero_delay": 0.12076368776063871,
+      "one_sample_delay": 0.060901107551399505
+    },
+    "ki_0.05": {
+      "zero_delay": 0.12051368775938906,
+      "one_sample_delay": 0.06040551583493152
+    }
+  },
+  "cases": {
+    "PI4": {
+      "kp": 0.05,
+      "ki": 0.05,
+      "zero_delay": {
+        "dominant_non_neutral_pole": [
+          0.9901759895128418,
+          0.0
+        ],
+        "magnitude": 0.9901759895128418,
+        "linear_velocity_stable": true
+      },
+      "one_sample_delay": {
+        "dominant_non_neutral_pole": [
+          0.9901752300830271,
+          0.0
+        ],
+        "magnitude": 0.9901752300830271,
+        "linear_velocity_stable": true
+      }
+    },
+    "PI5": {
+      "kp": 0.075,
+      "ki": 0.05,
+      "zero_delay": {
+        "dominant_non_neutral_pole": [
+          0.9934293575270526,
+          0.0
+        ],
+        "magnitude": 0.9934293575270526,
+        "linear_velocity_stable": true
+      },
+      "one_sample_delay": {
+        "dominant_non_neutral_pole": [
+          0.4947887801058948,
+          0.9974162441615916
+        ],
+        "magnitude": 1.1133979975894044,
+        "linear_velocity_stable": false
+      }
+    },
+    "PI6": {
+      "kp": 0.1,
+      "ki": 0.05,
+      "zero_delay": {
+        "dominant_non_neutral_pole": [
+          0.9950591093601658,
+          0.0
+        ],
+        "magnitude": 0.9950591093601658,
+        "linear_velocity_stable": true
+      },
+      "one_sample_delay": {
+        "dominant_non_neutral_pole": [
+          0.49397803322535583,
+          1.1858189546371138
+        ],
+        "magnitude": 1.284593667462925,
+        "linear_velocity_stable": false
+      }
+    },
+    "PI7": {
+      "kp": 0.1,
+      "ki": 0.025,
+      "zero_delay": {
+        "dominant_non_neutral_pole": [
+          0.9975271536678854,
+          0.0
+        ],
+        "magnitude": 0.9975271536678854,
+        "linear_velocity_stable": true
+      },
+      "one_sample_delay": {
+        "dominant_non_neutral_pole": [
+          0.49274438212371574,
+          1.1846106387031758
+        ],
+        "magnitude": 1.283004049659715,
+        "linear_velocity_stable": false
+      }
+    }
+  }
+}

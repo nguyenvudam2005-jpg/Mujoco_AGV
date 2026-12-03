@@ -1,0 +1,51 @@
+motor_controller:
+  control_rate: 100.0
+  command_timeout: 0.5
+  encoder_timeout: 0.1
+  diagnostic_rate: 10.0
+  wheel_joint_names:
+  - wheel_fl_joint
+  - wheel_fr_joint
+  - wheel_rl_joint
+  - wheel_rr_joint
+wheel_pid:
+  FL:
+    kp: 0.02
+    ki: 0.025
+    kd: 0.0
+    torque_min: -0.2
+    torque_max: 0.2
+    integral_min: -0.2
+    integral_max: 0.2
+    derivative_filter: 0.0
+    max_dt_s: 0.05
+  FR:
+    kp: 0.02
+    ki: 0.025
+    kd: 0.0
+    torque_min: -0.2
+    torque_max: 0.2
+    integral_min: -0.2
+    integral_max: 0.2
+    derivative_filter: 0.0
+    max_dt_s: 0.05
+  RL:
+    kp: 0.02
+    ki: 0.025
+    kd: 0.0
+    torque_min: -0.2
+    torque_max: 0.2
+    integral_min: -0.2
+    integral_max: 0.2
+    derivative_filter: 0.0
+    max_dt_s: 0.05
+  RR:
+    kp: 0.02
+    ki: 0.025
+    kd: 0.0
+    torque_min: -0.2
+    torque_max: 0.2
+    integral_min: -0.2
+    integral_max: 0.2
+    derivative_filter: 0.0
+    max_dt_s: 0.05

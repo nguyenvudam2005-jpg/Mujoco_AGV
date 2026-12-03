@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>agv_description</name>
+  <version>0.0.0</version>
+  <description>ROS 2 package skeleton for agv_description.</description>
+  <maintainer email="maintainer@example.com">Maintainer TBD</maintainer>
+  <license>TODO: license not yet specified</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

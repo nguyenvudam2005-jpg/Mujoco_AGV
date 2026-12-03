@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="Project_mujocoAGV">
+    <!-- Main MJCF entry point. Prototype parameters; run validation on Ubuntu before tuning. -->
+    <compiler angle="radian" autolimits="true" />
+    <option timestep="0.002" gravity="0 0 -9.81" integrator="implicitfast" />
+    <visual>
+        <global azimuth="135" elevation="-35" />
+    </visual>
+    <include file="environment.xml" />
+    <include file="robot.xml" />
+</mujoco>

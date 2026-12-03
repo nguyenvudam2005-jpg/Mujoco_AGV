@@ -1,0 +1,10 @@
+agv_mujoco_bridge:
+  ros__parameters:
+    model_path: ""
+    actuator_mode: velocity
+    headless: true
+    physics_rate: 500.0
+    encoder_rate: 100.0
+    imu_rate: 100.0
+    ground_truth_rate: 50.0
+    command_timeout: 0.5

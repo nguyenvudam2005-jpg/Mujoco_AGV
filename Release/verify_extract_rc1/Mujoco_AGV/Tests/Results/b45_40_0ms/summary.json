@@ -1,0 +1,118 @@
+{
+  "mujoco_version": "4.0.1",
+  "world": "D:\\Job\\Project_persional\\Mujoco\\Program\\Simulation\\MuJoCo\\models\\world_torque_1ms.xml",
+  "robot": "D:\\Job\\Project_persional\\Mujoco\\Program\\Simulation\\MuJoCo\\models\\robot_torque.xml",
+  "isolated_effective_inertia_kg_m2": 0.0006027668684463835,
+  "model": "FL hub and eight passive rollers; chassis fixed; no contacts; original gravity and integration options",
+  "pid": "Production PIDController C++ linked through C ABI; first encoder sample primes; no ROS transport jitter",
+  "artificial_actuator_delay_samples": 0,
+  "setpoint_rad_s": 3.0,
+  "pid_dt_s": 0.005,
+  "physics_dt_s": 0.001,
+  "encoder_and_pid_timing": "ideal simulated timestamps; watchdog and wall-clock encoder age not simulated",
+  "torque_limit_nm": 0.2,
+  "cases": {
+    "G02": {
+      "mean_speed_rad_s": 2.9999868235841474,
+      "rmse_rad_s": 2.316523262270785e-05,
+      "mean_error_rad_s": 1.3176415852359613e-05,
+      "std_rad_s": 1.9052823091338833e-05,
+      "overshoot_percent_full_run": 0.0,
+      "settling_time_s_2pct_through_end": 0.1360000000000001,
+      "saturated_fraction_pid_updates": 0.0,
+      "fft_peak_hz_last_half": 0.19996000799833355,
+      "metric_window_s": [
+        5.000000000000004,
+        9.999999999999897
+      ],
+      "kp": 0.02,
+      "ki": 0.025,
+      "kd": 0.0
+    },
+    "G04": {
+      "mean_speed_rad_s": 2.9993304294591883,
+      "rmse_rad_s": 0.0008692980596605172,
+      "mean_error_rad_s": 0.0006695705408118858,
+      "std_rad_s": 0.0005543955333572041,
+      "overshoot_percent_full_run": 0.0,
+      "settling_time_s_2pct_through_end": 0.07200000000000005,
+      "saturated_fraction_pid_updates": 0.0,
+      "fft_peak_hz_last_half": 0.19996000799833355,
+      "metric_window_s": [
+        5.000000000000004,
+        9.999999999999897
+      ],
+      "kp": 0.04,
+      "ki": 0.025,
+      "kd": 0.0
+    },
+    "G05": {
+      "mean_speed_rad_s": 2.999966054326602,
+      "rmse_rad_s": 5.378071790872602e-05,
+      "mean_error_rad_s": 3.394567339797021e-05,
+      "std_rad_s": 4.171398897655678e-05,
+      "overshoot_percent_full_run": 0.0,
+      "settling_time_s_2pct_through_end": 0.047000000000000035,
+      "saturated_fraction_pid_updates": 0.0,
+      "fft_peak_hz_last_half": 0.19996000799833355,
+      "metric_window_s": [
+        5.000000000000004,
+        9.999999999999897
+      ],
+      "kp": 0.05,
+      "ki": 0.05,
+      "kd": 0.0
+    },
+    "G075": {
+      "mean_speed_rad_s": 2.9996488414534466,
+      "rmse_rad_s": 0.0004681460905798179,
+      "mean_error_rad_s": 0.00035115854655377654,
+      "std_rad_s": 0.0003095939878411825,
+      "overshoot_percent_full_run": 0.0,
+      "settling_time_s_2pct_through_end": 0.03000000000000002,
+      "saturated_fraction_pid_updates": 0.0005,
+      "fft_peak_hz_last_half": 0.19996000799833355,
+      "metric_window_s": [
+        5.000000000000004,
+        9.999999999999897
+      ],
+      "kp": 0.075,
+      "ki": 0.05,
+      "kd": 0.0
+    },
+    "G10": {
+      "mean_speed_rad_s": 2.999200431326513,
+      "rmse_rad_s": 0.0009683379721054717,
+      "mean_error_rad_s": 0.0007995686734870059,
+      "std_rad_s": 0.0005462310542248281,
+      "overshoot_percent_full_run": 0.0,
+      "settling_time_s_2pct_through_end": 0.02100000000000001,
+      "saturated_fraction_pid_updates": 0.0005,
+      "fft_peak_hz_last_half": 0.19996000799833355,
+      "metric_window_s": [
+        5.000000000000004,
+        9.999999999999897
+      ],
+      "kp": 0.1,
+      "ki": 0.05,
+      "kd": 0.0
+    },
+    "G15": {
+      "mean_speed_rad_s": 2.998104553465615,
+      "rmse_rad_s": 0.0020926675898927946,
+      "mean_error_rad_s": 0.0018954465343849587,
+      "std_rad_s": 0.0008868709472498064,
+      "overshoot_percent_full_run": 9.563888352902094,
+      "settling_time_s_2pct_through_end": 0.022000000000000013,
+      "saturated_fraction_pid_updates": 0.001,
+      "fft_peak_hz_last_half": 0.19996000799833355,
+      "metric_window_s": [
+        5.000000000000004,
+        9.999999999999897
+      ],
+      "kp": 0.15,
+      "ki": 0.05,
+      "kd": 0.0
+    }
+  }
+}

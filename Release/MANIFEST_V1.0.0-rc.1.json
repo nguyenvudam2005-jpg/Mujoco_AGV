@@ -1,0 +1,1319 @@
+{
+  "version": "V1.0.0-rc.1",
+  "packaged_utc": "2026-12-03T08:43:19.484674+00:00",
+  "zip": "Mujoco_AGV_V1.0.0-rc.1.zip",
+  "zip_bytes": 18701729,
+  "zip_sha256": "cb411154f595416838b7fcc273f0b48b514f4abab62d347591b8d57da38dde9c",
+  "files": [
+    {
+      "path": ".gitignore",
+      "size": 130,
+      "sha256": "63cbf72936f2ca5db15d100736e510f33bd865ac2b4c43d14d6a0f386bd0264c"
+    },
+    {
+      "path": ".graphifyignore",
+      "size": 197,
+      "sha256": "e1ff5535696deb0bfbaa88e2940a6e9e100ca1f4b3a6782b698faab700eeb475"
+    },
+    {
+      "path": "AGENTS.md",
+      "size": 3840,
+      "sha256": "150389af2cbc280324e18bf4c7b4bdee962d2c187467ebccdcd01838d9ef7cbd"
+    },
+    {
+      "path": "AI/ARCHITECTURE.md",
+      "size": 1140,
+      "sha256": "967cb965151c89a088348f83345622eaefc7e5543fff44d5024bd34c4ec991d4"
+    },
+    {
+      "path": "AI/Archive/AGENTS_legacy.md",
+      "size": 63524,
+      "sha256": "366cddee921e38d4e216ef785ef36702c18a925010bcdab5859df536faac0706"
+    },
+    {
+      "path": "AI/Archive/ARCHITECTURE_legacy.md",
+      "size": 39858,
+      "sha256": "0653f427ca79c4727920fa25963d2b624627d8cfc87c3887b94ede9e391dea13"
+    },
+    {
+      "path": "AI/Archive/DECISIONS_legacy.md",
+      "size": 5652,
+      "sha256": "ca10fdf5ee7cf5d7ee37571a113baba8bc4d4abee49c22422affaad576f6ea09"
+    },
+    {
+      "path": "AI/Archive/HANDOFF_legacy.md",
+      "size": 16371,
+      "sha256": "4dfd398d9796231b52e3a7c9cc115334d83637b9a0444ca11993e5befbd61bbb"
+    },
+    {
+      "path": "AI/Archive/PROJECT_legacy.md",
+      "size": 29722,
+      "sha256": "372589db7741be415779cc3d9ed6ad3255b7cb85de211e0dd95d2f5fdf70d534"
+    },
+    {
+      "path": "AI/Archive/STATE_legacy.md",
+      "size": 49465,
+      "sha256": "da66fc723c66f554cae740a9f1fc17fa01d4bed3a4c7ce2f57facf07c7f594c3"
+    },
+    {
+      "path": "AI/Archive/TASKS_legacy.md",
+      "size": 13850,
+      "sha256": "af56df16260bd22e5d63e78322769d79e20b9a5e5a7f6eb4b5a2cfbb493fad52"
+    },
+    {
+      "path": "AI/Archive/TEST_PLAN_legacy.md",
+      "size": 13062,
+      "sha256": "67f17bf802f383915f7dbf7b0f5949b9a22bb4043fd334d464eb78c4950c9df7"
+    },
+    {
+      "path": "AI/DECISIONS.md",
+      "size": 1929,
+      "sha256": "74d5b8b2b87c9a562213f5652389029bddce17b53b2d8f0a79e84135454f99d2"
+    },
+    {
+      "path": "AI/HANDOFF.md",
+      "size": 4103,
+      "sha256": "d89f092f94bc8db744315158f444c36c9545ce0ccdf9b763d83873ed208ca438"
+    },
+    {
+      "path": "AI/PLUGINS.md",
+      "size": 574,
+      "sha256": "ddb3a127fc8cd6024aaea8fbd470779da24166d2cd8a8e0c900f65cbcf9b2e97"
+    },
+    {
+      "path": "AI/PROJECT.md",
+      "size": 721,
+      "sha256": "56743f3901c80ab1b9a115513808bf268e19ad9fcca4277a47ef2bc2cbe5a919"
+    },
+    {
+      "path": "AI/STATE.md",
+      "size": 3305,
+      "sha256": "3155157888b9d8c24a1f6875f639f67f81f70d579ac0e25a66cbb463f1d3d24e"
+    },
+    {
+      "path": "AI/TASKS.md",
+      "size": 2396,
+      "sha256": "8530ccc8958776f995492e7dd1c4fe7975645794b8a9f1e5bd5ef5beb58270b0"
+    },
+    {
+      "path": "AI/TEST_PLAN.md",
+      "size": 1259,
+      "sha256": "42edea5326e43d891a811f0473382b0ca0ddce43056bc9642931fa3769f06fbf"
+    },
+    {
+      "path": "AI_MEMORY/README.md",
+      "size": 494,
+      "sha256": "5bf511d781d25f49b1f8e94caa73f205616ac80124b8c1d2f90563ff8de1daf3"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 829,
+      "sha256": "1f43f5267919a125849f7fa7c0eb6c9a0a4196d35f5e6b43293604f52cee37a9"
+    },
+    {
+      "path": "Docs/Architecture/CONTROL_SYSTEM.md",
+      "size": 1419,
+      "sha256": "44aaa0433e52b5352674bf9e2a0e3187090a1b97c8b180568e7b7803e52884a8"
+    },
+    {
+      "path": "Docs/Architecture/DATA_FLOW.md",
+      "size": 1102,
+      "sha256": "08ff682f101fa7fb512ff04be80713cea2cf82d3de59fc925e4d7cc835b9e19d"
+    },
+    {
+      "path": "Docs/Architecture/DEPENDENCIES.md",
+      "size": 1556,
+      "sha256": "aadfd1640996a544077f3160314b48f01561615a19910fc2cc5815f0ad4911d1"
+    },
+    {
+      "path": "Docs/Architecture/README.md",
+      "size": 662,
+      "sha256": "fc42c48c784933c1739638f6b7e67830320bc556cb06b0f61ee7459d335898d9"
+    },
+    {
+      "path": "Docs/Architecture/RELEASE_WORKFLOWS.md",
+      "size": 1500,
+      "sha256": "7154b8c7efaa8820c3aca06b321bc489d38a237420f99583ac4cbbbd4a62d6c7"
+    },
+    {
+      "path": "Docs/Architecture/ROS2_GRAPH.md",
+      "size": 1128,
+      "sha256": "788c40bdf7ceb93fc9ac223b610bbdf05f8c9b29a3b6762b8b1acddf26361a01"
+    },
+    {
+      "path": "Docs/Architecture/STATE_MACHINE.md",
+      "size": 1662,
+      "sha256": "613e2d3bb41c105471e13195a24304f41b385599418c19b69ab7702fe16561a3"
+    },
+    {
+      "path": "Docs/Architecture/SYSTEM_ARCHITECTURE.md",
+      "size": 1374,
+      "sha256": "efbf55336073b069a0acfaa69147bf9a11eb641a8b71215dd45f8e9ae07fb92f"
+    },
+    {
+      "path": "Docs/B45_20_MOTOR_ANALYSIS.md",
+      "size": 7937,
+      "sha256": "4de0a3e84b6689a2213698f8ebf459da83d3bee3a980681eb693dad47e06ce7f"
+    },
+    {
+      "path": "Docs/B45_31_7_ISOLATED_MOTOR.md",
+      "size": 6854,
+      "sha256": "1089b1fbcdc708537427f97ac489014cd558d29a2b33cb185391c45a4ceacfc9"
+    },
+    {
+      "path": "Docs/B45_40_MOTOR_200HZ.md",
+      "size": 7114,
+      "sha256": "f3273dd08a628c2ce3fb01218a744dc3de413874855620b10121fcc3220b155b"
+    },
+    {
+      "path": "Docs/CONTROL_THEORY.md",
+      "size": 10988,
+      "sha256": "56a042ebecc38eafbe17424521b93affe9a0181ec875227604c8b5dae708f137"
+    },
+    {
+      "path": "Docs/COORDINATE_SYSTEM.md",
+      "size": 1129,
+      "sha256": "e3f2b274c6e5c84b4b07e21037af1244a3350823d887b3c567857a96626f88e1"
+    },
+    {
+      "path": "Docs/INSTALLATION.md",
+      "size": 1919,
+      "sha256": "bda6790d8d77fc8fc6a88d7c749c03a0034a37378977cb227b2a76cbf5823959"
+    },
+    {
+      "path": "Docs/KINEMATICS.md",
+      "size": 4756,
+      "sha256": "d9e94cec1f24507b08859e71b9d1d40c29b6a7efa9d0fbbad17db2189448b628"
+    },
+    {
+      "path": "Docs/PROJECT_AUDIT.md",
+      "size": 3311,
+      "sha256": "10fba68b4d387aaae08c5a6614cde9d7c86473c8c60ad8882804ace5181f9587"
+    },
+    {
+      "path": "Docs/PROJECT_INVENTORY.csv",
+      "size": 37830,
+      "sha256": "6acf0ca201438cc88975fd0e27939eb671ee2e89dcc604a8f1968b7c6001f770"
+    },
+    {
+      "path": "Docs/REQUIREMENTS.md",
+      "size": 1833,
+      "sha256": "d289c58ebd5a0c231b10fc835f1db692f298eaefe4b88f5f109f9a33977811f8"
+    },
+    {
+      "path": "Docs/ROBOT_SPEC.md",
+      "size": 5149,
+      "sha256": "25f039ac9fd4a1b64cd98684e2a4e27eadd6a6e24b3cdb76c523300fb7656904"
+    },
+    {
+      "path": "Docs/ROS2_TOPICS.md",
+      "size": 6432,
+      "sha256": "da3f632be3f18a107d78c74def0aa72433f7c1458cdb2e5a87750e2637b1466d"
+    },
+    {
+      "path": "Docs/TECHNICAL_V1.md",
+      "size": 3463,
+      "sha256": "5eb9301557a02d17c93b14b1e118fb879aae5417ae5a331900b9ae4e7b97f9b4"
+    },
+    {
+      "path": "Docs/USER_GUIDE.md",
+      "size": 2296,
+      "sha256": "2ce677effc8ed743689010c6c734766b22199a409f28bad8bcd934f88eb5d37d"
+    },
+    {
+      "path": "graphify-out/graph.html",
+      "size": 1037669,
+      "sha256": "f89b164f04a7c82e8d2ff804e885b70511e2f9b988395448a0f7e1c0847981bc"
+    },
+    {
+      "path": "graphify-out/graph.json",
+      "size": 1097638,
+      "sha256": "fd955acd2da5048ece1c6e4e8751a6d123cea05b7f6fcf9577239b174e3a803d"
+    },
+    {
+      "path": "graphify-out/GRAPH_REPORT.md",
+      "size": 10855,
+      "sha256": "c41940470d903be5fa440d30a01b4e7959d80a77414aa259385f54fb306af5fd"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_bringup/CMakeLists.txt",
+      "size": 178,
+      "sha256": "6be01903e520ca686240ace412180e60d9c4fb64df66ce265034bff01e017d35"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_bringup/config/settling.yaml",
+      "size": 235,
+      "sha256": "a513cd6b21fc11c66bfcc9cc11ce2bc81beb5ecc0559da5f4f177bc285009e9a"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_bringup/launch/master.launch.py",
+      "size": 2463,
+      "sha256": "dc0541842b0be1bddff17e499103dd1ba000202827c0dd16db8a3f0a48b9652a"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_bringup/launch/phase05.launch.py",
+      "size": 4607,
+      "sha256": "ff6852ca89bbb9993871685cc407041a704bcd3ca846f8b6273aefe05f352aaf"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_bringup/package.xml",
+      "size": 715,
+      "sha256": "592044d49539a5a57013df2115d574d37ad95372a7941f9efd264155ce69f7b6"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/CMakeLists.txt",
+      "size": 3576,
+      "sha256": "f1543e3f78c5f855f0a3ebe3b625ccb5ab3be770189ea44ad016259ab51e5971"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/config/pid.yaml",
+      "size": 1265,
+      "sha256": "f6e160fdd8d7765a59fbc8ea808359c95a6ec1a2cdf93c1bd6ec09e12ebbaf97"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/include/agv_controller/encoder_timing.hpp",
+      "size": 1729,
+      "sha256": "a5043315931caeb0b79a23b239aca080fae82dd39789523f807a42ab52c325ed"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/include/agv_controller/motor_control_logic.hpp",
+      "size": 3027,
+      "sha256": "9b66473664da2b16b10ed9163b7c340b4bd549df8a5e119c8bed00fa992a8ea3"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/include/agv_controller/pid_controller.hpp",
+      "size": 2071,
+      "sha256": "984c427be300d046bdd8d9f1bed885881a6904bc33cb0b73d9208fe0f1eefc02"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/include/agv_controller/torque_model_limits.hpp",
+      "size": 374,
+      "sha256": "26a51c8353f9213071857ac333e1477ddbaef82399dab4170a91723467541700"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/include/agv_controller/wheel_pid_manager.hpp",
+      "size": 2904,
+      "sha256": "9c62a32d3175baabdad8369c01b0e94ffaa62b02b96da90d180005c216c9c222"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/launch/motor_controller.launch.py",
+      "size": 1346,
+      "sha256": "3a548ec7da6647a6626fe6e0cc876bd3f41630648a3becde2d2b48c0ad35f997"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/package.xml",
+      "size": 1251,
+      "sha256": "e508826b9755006f1e1e4f63dd99521b673930aba288a1dcfda40e09ec22611f"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/scripts/pose_controller_node.py",
+      "size": 4683,
+      "sha256": "cbe31e5aaf35bba417b1e2b6d87109ba171358de32002e5bb7a2b5f692cb7a1d"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/src/motor_control_logic.cpp",
+      "size": 6556,
+      "sha256": "55661913913fb7f7bbd218a2513a93ad0de2ffac090ae18ba09bca444de0ab59"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/src/motor_controller_node.cpp",
+      "size": 16681,
+      "sha256": "96882c95a11f5b66479d5e785c7c2271622b25e4a61685bf08037a15aeb62017"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/src/pid_controller.cpp",
+      "size": 5109,
+      "sha256": "ee136e6f43209693849858df4b968e3f0be0aadcd29efd68501d84722e3ae5cb"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/src/torque_model_limits.cpp",
+      "size": 2843,
+      "sha256": "6fd3c6126f0dc544b28377edb5f61d7e8b4a1678d7e7f959e17af72e1f5a9a7b"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/src/wheel_pid_config_yaml.cpp",
+      "size": 3641,
+      "sha256": "5389895cca62108e5b67044854213427d425933a899520da653824fd22c31d8b"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/src/wheel_pid_manager.cpp",
+      "size": 4484,
+      "sha256": "571d117b19277c0e3c5eeb308d8326605d62216b15bee53ead625463b63886b1"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/test/test_encoder_timing.cpp",
+      "size": 577,
+      "sha256": "6f5dbbda746f54b87a7009c8d0a5a25d353960abf6afd552099db7ad64dc01d1"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/test/test_motor_control_logic.cpp",
+      "size": 6999,
+      "sha256": "b77cc3ccd1f1d88603cb598d4e314b28ee35a65f96aeda27866953c5714e8bf4"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/test/test_motor_node_ros.launch.py",
+      "size": 8898,
+      "sha256": "1e337ef7cfd1116ff92bd3a219b8129ddc0063ee3c613fc8167169f1d8f5f2b2"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/test/test_pid_controller.cpp",
+      "size": 5497,
+      "sha256": "a68021fa45a7a5e9972243e12876c955732fc99c302086958bdbfe411d5cc59b"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/test/test_wheel_pid_config.cpp",
+      "size": 4113,
+      "sha256": "71be1fc635f3fc706ab81ce10d2f0e8cd520abd21b9b88c78d761419acf4542b"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_controller/test/test_wheel_pid_manager.cpp",
+      "size": 6543,
+      "sha256": "66fffe47e171833a3a0985ec866b2c1dc4fa1071d48741602310f54947625d0c"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_description/CMakeLists.txt",
+      "size": 175,
+      "sha256": "9965076c0b4be66b2469ac202d023ad20b5858035cb722c2b931081bf544951e"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_description/config/robot.yaml",
+      "size": 571,
+      "sha256": "26ea9635b852b159e200bbf19fc322520bb5aaea8577670712f524288a144039"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_description/package.xml",
+      "size": 426,
+      "sha256": "f8f65304abb975216f1c4d54690ad83b0fb737ca31ba265e28cd2d64c929278d"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_kinematics/CMakeLists.txt",
+      "size": 2623,
+      "sha256": "11f67029d73d784fb5c8e2a9b2d32bf70d188cc9d850b6a2f9ca5adb6f803a53"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_kinematics/config/kinematics.yaml",
+      "size": 89,
+      "sha256": "c5901165a3eee5d081f32bf60db55eea376d0f00bbf3937af5d2b79dea19e175"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_kinematics/include/agv_kinematics/mecanum_kinematics.hpp",
+      "size": 1856,
+      "sha256": "78376697bf5088eb5e5b883ce74c1fd9e9bb2548ce0e8db776671c9a7ba1d78c"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_kinematics/include/agv_kinematics/node_logic.hpp",
+      "size": 940,
+      "sha256": "3362407bfa047ddc08377759be3a37ae605c90c7e391c050d3507337162bcfcc"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_kinematics/launch/kinematics.launch.py",
+      "size": 1135,
+      "sha256": "a086c60aeb1a51513b749f0b19e52a7aff982ab43257de92bfb991f80cd06335"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_kinematics/package.xml",
+      "size": 985,
+      "sha256": "60619a2fa1491d88d2b4465f7146f92e16f03ca7639d166e622adcb057827f16"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_kinematics/src/agv_kinematics_node.cpp",
+      "size": 4803,
+      "sha256": "a83184b2cdd8435a9da9aa65b7b1d44ed4aaaf43d10dcc1d86cc223de6b6d85f"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_kinematics/src/mecanum_kinematics.cpp",
+      "size": 3494,
+      "sha256": "ef33082bdaf4ca2b86bf1d248601773d827d52ff1185333c074818f67d4c5e06"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_kinematics/src/node_logic.cpp",
+      "size": 2091,
+      "sha256": "e4448b4cb963ce88406202f378329f73c55213e7f32dac865b973ff1a4d55056"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_kinematics/src/robot_geometry_yaml.cpp",
+      "size": 1357,
+      "sha256": "1ab94fdd66721e463dcde6aeed0846cb074330dad3ed912bd0fe0d36a74bbfec"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_kinematics/test/README.md",
+      "size": 1554,
+      "sha256": "c1279fbe9c6661081681418ba1177020ea53bd518e4ceda587880f87afc83a70"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_kinematics/test/test_forward.cpp",
+      "size": 4808,
+      "sha256": "7b5c3d5fc8937e81d5648afc9fd0613dccf522877aeee5cfff64964db616969a"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_kinematics/test/test_geometry_yaml.cpp",
+      "size": 1084,
+      "sha256": "825fbc9449cbb4ef7b5a35e141bedf476707a5f59fcaf3c61cce29832d14bf09"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_kinematics/test/test_inverse.cpp",
+      "size": 3773,
+      "sha256": "1f03a0052b02dfb66e79e90460388230d9f525db04584941c58f79363cd85e90"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_kinematics/test/test_node_logic.cpp",
+      "size": 3058,
+      "sha256": "7b49d8ef8c8589f0b3c52a3f32aeafca3481606392d16b25a2b18e3525cf32be"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_kinematics/test/test_node_ros.launch.py",
+      "size": 4542,
+      "sha256": "f03143174614e202632a6b28621904f6bcce1f4e0ac4027ac155b335bd94b00e"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/agv_mujoco_bridge/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/agv_mujoco_bridge/actuator_contract.py",
+      "size": 3107,
+      "sha256": "322d1711d1ae661b0259ea3454892dcafd2444d8afb9a5de40126d3a9ec5ccb4"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/agv_mujoco_bridge/bridge_node.py",
+      "size": 23401,
+      "sha256": "f0b71d69e7ce865dd18aac8255ad2fc3850deaef3fcbebfbb7da2e389e63eb33"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/agv_mujoco_bridge/debug_csv.py",
+      "size": 7373,
+      "sha256": "1b64017df08e42fc6d7a88648cce1fc481ca41802b8a7f9da7a9db1f2925d2da"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/agv_mujoco_bridge/viewer_process.py",
+      "size": 2032,
+      "sha256": "a6e44e56468926ef172f1d52e7ed70da557cbcc1aff90454ba1e5b97af9f648c"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/config/simulation.yaml",
+      "size": 225,
+      "sha256": "a9c60d2430bc09b7dbaae9314331838dcf2ddf634778a0bb7e6d3f6ce8a8f7bc"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/launch/bridge.launch.py",
+      "size": 1284,
+      "sha256": "daec7fd27f8fe5b6e0ca237f49c55a1fae99c961339402feb76a3af0e320d417"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/package.xml",
+      "size": 975,
+      "sha256": "149998b78d95f9bfdae310b721980bdbd81a7734b040ec3c53845764f2d0ebc8"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/README.md",
+      "size": 5891,
+      "sha256": "b3fd67cbe8ea292f9ba5332bec200fbd2e8feb71f8e4d737a9877ec968d425f8"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/resource/agv_mujoco_bridge",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/setup.cfg",
+      "size": 103,
+      "sha256": "d9d986217642d7a0f865b7dacc0a0c488111c87fdab1d458764198a20cfc62e6"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/setup.py",
+      "size": 863,
+      "sha256": "94fe0ff3fa78f7a21e0b48899ca33409af9c863da6632fd09d3c02e705ec943e"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/test/test_actuator_contract.py",
+      "size": 2948,
+      "sha256": "c59f3ee42fc37d00df025cacb1974a8ff907ffe272f8e7fe5b7677c5fbd3f305"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/test/test_bridge_ros_integration.py",
+      "size": 4710,
+      "sha256": "5c6864aa406f6a3b5e61fa5ef6c73d7a7063e8674f712b00a4b14a21d66b1655"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/test/test_debug_csv.py",
+      "size": 1930,
+      "sha256": "77a2e58fdfc9ef8c19338264a0c5240f4732c5c3defca850bff7e37166314edb"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_odometry/CMakeLists.txt",
+      "size": 186,
+      "sha256": "19a3a71ea56b3eb3c2b6f46f77750785a2e29154a65305bee7335029377ed901"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_odometry/package.xml",
+      "size": 652,
+      "sha256": "ebbda6e2386b42c8c0a8a30ac5f86a53a5f762ed6fd6beed59f6ecb7f0757c3e"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_odometry/scripts/odometry_node.py",
+      "size": 4355,
+      "sha256": "aea0238628cdfe38a1b2d8397e3f5cc56a4ca27425c0651d3686d2fa888d1f81"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_trajectory/agv_trajectory/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_trajectory/agv_trajectory/control_center.py",
+      "size": 46496,
+      "sha256": "98d61e0e4afc2479af56b078c22912ce387212f98834ceaffcb8d4ef41a5b596"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_trajectory/agv_trajectory/planning.py",
+      "size": 3715,
+      "sha256": "1627c77410dc694cb4ecf74c77d3236baecd7dc3f01e800b60f8abd00cd512cc"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_trajectory/agv_trajectory/serial_monitor.py",
+      "size": 11649,
+      "sha256": "2e2c2f685f449a013e7ba8a3a278c6a5cfceaa9b3db109172ab19662da7bb4ff"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_trajectory/agv_trajectory/web/index.html",
+      "size": 43949,
+      "sha256": "70642a2593822d1985ca4a6a175f5b7ba1dddb1c47295f2dcc487ab17a82419b"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_trajectory/package.xml",
+      "size": 795,
+      "sha256": "8f0f3aa440ed170baa1794aa6b91c13cb062c50397adfa9866e40f54e5250f40"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_trajectory/resource/agv_trajectory",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_trajectory/setup.cfg",
+      "size": 97,
+      "sha256": "72b1ee1acdb677d17926a4b5367678b70d13a104c4b5f3d5eecd1707e9724ae2"
+    },
+    {
+      "path": "Program/ROS2/ros2_ws/src/agv_trajectory/setup.py",
+      "size": 757,
+      "sha256": "77c564e00598db829933120fd4d195874c6ba7978363a155dc821f3a36822c8d"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/meshes/cad_body_0.stl",
+      "size": 7250084,
+      "sha256": "18d15ade97f1515025bba7c844b53b0357bcda528ca4aede9db63da3b3b67821"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/meshes/cad_body_1.stl",
+      "size": 7250084,
+      "sha256": "87b068f2debc3db6eb0eea6565c8094cd1c923b1ade5108fdcc7dbc6c46584cc"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/meshes/cad_body_2.stl",
+      "size": 7250084,
+      "sha256": "d30f37350a7f65a96badbbf877e2657fe51d869368e410e165d6424fb7692cab"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/meshes/cad_body_3.stl",
+      "size": 6575134,
+      "sha256": "48ecce74dae96e2f470b10cfb9fc4c800a979c2ee1372bc317ab420558d658aa"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/meshes/cover_01.stl",
+      "size": 189684,
+      "sha256": "ca0d91ef639226ec9695cf69adf36cacd989e1b7dbf8f76866fbdb53975d3360"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/meshes/cover_02.stl",
+      "size": 189684,
+      "sha256": "e75badfa3909fcb50a2d2c53b9aed0729acbd525d6dd827e1164c22828f57176"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/meshes/cover_03.stl",
+      "size": 152684,
+      "sha256": "8aaa156999763549a8c1b119621051df08a8666fe33d6baece69e6684c0672dc"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/meshes/cover_04.stl",
+      "size": 203684,
+      "sha256": "bdc0b10c60327af833c4b5c9f11d87e24f9f384b11793380e3842bf3c2da4e93"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/models/environment.xml",
+      "size": 4036,
+      "sha256": "d3a61552fd18edba9d5bf4cae0a8e7a6f23cf1045410b1f350bdf7b1b64c57e5"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/models/robot.xml",
+      "size": 31391,
+      "sha256": "9de0383f02e034fd77972bd973a81d9065a69e126ad2234f3340e0198d0da1fb"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/models/robot_torque.xml",
+      "size": 31388,
+      "sha256": "827390d496f013be6854b5ed85447eda0204f0b3176951584cfbbaa547f67860"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/models/world.xml",
+      "size": 467,
+      "sha256": "ef3135d583c3093c6bde3335ec9550b0a89f1ee89931a8909c42845049c0aa28"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/models/world_torque.xml",
+      "size": 474,
+      "sha256": "0b152379882db8aedcc4890da6b6407308886ce57e43d68648f7da7c0d355b51"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/models/world_torque_1ms.xml",
+      "size": 476,
+      "sha256": "7d799781300116b4e97c997142f89f4bf3dec1953f1e5393a21cf75dddde7e5e"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/scripts/analyze_isolated_stability.py",
+      "size": 5163,
+      "sha256": "9e2b642422ba7c27b93b6c102ef03e8316e52b84d6884da52e8e88afef9d8181"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/scripts/analyze_motor_debug.py",
+      "size": 6494,
+      "sha256": "7b2447be573ddb42d3a49db363404cc6583e8f3d67f97bddf2136b56e8d31682"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/scripts/generate_model.py",
+      "size": 1602,
+      "sha256": "1d1e43b48ad4a16bf86c75f4d46a991c2ba7a8e70ca652e9a6083c2f74decb54"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/scripts/inspect_motor_dynamics.py",
+      "size": 4663,
+      "sha256": "3454c65fe5b5ece9cc95e12ade1c43651a7b11f0608a9690b0e39de42b30286a"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/scripts/isolated_pid_shim.cpp",
+      "size": 1028,
+      "sha256": "275d1e142070ff4cc44f988879768b1785ca9fbfc4f7dbd0d57ce8ab172aa287"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/scripts/measure_motor_rates.py",
+      "size": 6010,
+      "sha256": "977299e3007ae725fff63283f7733b8839a071163f5d7acff06ee68d4161b9f6"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/scripts/parse_logs.py",
+      "size": 3823,
+      "sha256": "8c4de1a0190cb412e234356ed69945a0cc78edea47a1754cfa86b4b7df75407a"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/scripts/prepare_b45_40_config.py",
+      "size": 1007,
+      "sha256": "cfe749111d5bf597e888cd5d1484f09e9d6c82309689fcb8793ccffa0e597766"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/scripts/prepare_b45_controls.py",
+      "size": 2128,
+      "sha256": "71dd83fbbef56d3d35493de1c4ead44988da2debd18549997e0f192b212d200b"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/scripts/run_simulation.py",
+      "size": 8668,
+      "sha256": "7fe16b5aa83e588d08eb23c569962e34a368bf734f2cc2a35e1cb021d610d47e"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/scripts/test_isolated_motor.py",
+      "size": 15001,
+      "sha256": "5c75ad194385f3e8340a458b58f420a31ef03faafd506f1661043baf48eda72f"
+    },
+    {
+      "path": "Program/Simulation/MuJoCo/scripts/test_torque_actuator.py",
+      "size": 8156,
+      "sha256": "b2fd2e02a9d83859f779e3845bcfc810c89c5bf710bc12aabd82b383a61cbdb6"
+    },
+    {
+      "path": "README.md",
+      "size": 20544,
+      "sha256": "b05f89260017b41120201ebcb9427fa150aa0c649ad4ddea036a90c800852de8"
+    },
+    {
+      "path": "RELEASE_REPORT.md",
+      "size": 4389,
+      "sha256": "3a8f035fb806c519242ef6562bb8501a68737c7932cc8b2593c5875a3a6f5ee7"
+    },
+    {
+      "path": "run_agv.py",
+      "size": 6878,
+      "sha256": "f0c8abfaf02f55903287d469f08c5dc73861981dfe38463b18c0b932c6292239"
+    },
+    {
+      "path": "Tests/Automation/check_domain.py",
+      "size": 488,
+      "sha256": "c8eb97060599b92d9b933133a93e8f869dc96ee8935b11692692a8c20c0f709b"
+    },
+    {
+      "path": "Tests/Automation/common.py",
+      "size": 4530,
+      "sha256": "08d2f4e1d9c8829135081f7f81075fa79772db60aa80bc6494d03e69bdb918f3"
+    },
+    {
+      "path": "Tests/Automation/connection_test.py",
+      "size": 9938,
+      "sha256": "9fb838f8895c9a9d20336b3cb436938740997bb344044dc5adc6cd5cf25d6542"
+    },
+    {
+      "path": "Tests/Automation/generate_report.py",
+      "size": 3137,
+      "sha256": "047f33dffe3142c535825bf7f8defd032b3984e7bc0d8917d03c9cdf943f261e"
+    },
+    {
+      "path": "Tests/Automation/master_probe.py",
+      "size": 2007,
+      "sha256": "64a5849cb48837f2740036ad1a9e1b2d0db07264c112331f83d5ad70d146ec94"
+    },
+    {
+      "path": "Tests/Automation/master_tests.py",
+      "size": 7909,
+      "sha256": "7b02c33181ad74c23defc1f6e42ac568d9a24616fa4075d7250590a8b3669893"
+    },
+    {
+      "path": "Tests/Automation/metrics.py",
+      "size": 9052,
+      "sha256": "b79ac5b176a04bce6ee9bc3ed43c8031aa1cc68b8daa03a0fa4fb861a5c47c3b"
+    },
+    {
+      "path": "Tests/Automation/motor_worker.py",
+      "size": 13205,
+      "sha256": "8d29b3c7bca9932f304a09a2d4d8801d49adcb568f8f72ba20183d08a64a55b8"
+    },
+    {
+      "path": "Tests/Automation/README.md",
+      "size": 4727,
+      "sha256": "f081f8770963d305c6b6f09bfb62e73d5cdfbb999890f21e32361ae1d29713e7"
+    },
+    {
+      "path": "Tests/Automation/run_all.py",
+      "size": 856,
+      "sha256": "3e47ac3e45b1790005c3608687b6737399316d6a86fdfd8965d1270acc69dc4c"
+    },
+    {
+      "path": "Tests/Automation/run_motor_pid.py",
+      "size": 27117,
+      "sha256": "c6a3435d16878d84d4988c643409344898c169a31853e7bb3b6116fc348b1a70"
+    },
+    {
+      "path": "Tests/Automation/run_odometry.py",
+      "size": 189,
+      "sha256": "26edd37f0281ec713ddc91d8e214a473428b3ae7cf2d520787995eeb039c3d94"
+    },
+    {
+      "path": "Tests/Automation/run_pose.py",
+      "size": 183,
+      "sha256": "71de6fd5faf4cd74c3a2479490124032a3343142a920973ec16257e017c154a6"
+    },
+    {
+      "path": "Tests/Automation/run_system.py",
+      "size": 190,
+      "sha256": "ee40779639d9a44ae59b26989ef3b60df606168636f2355bae0719d21cfb0769"
+    },
+    {
+      "path": "Tests/Automation/run_trajectory.py",
+      "size": 200,
+      "sha256": "1e7fe06fea99c08cde9584e496b6281258c3702f3401dd042c795872a0438f98"
+    },
+    {
+      "path": "Tests/Automation/trajectory_suite.py",
+      "size": 9295,
+      "sha256": "3b8bb6daffe0e37e598fb9f06481a682d98d24ddb1b76436cadc0de795a1b331"
+    },
+    {
+      "path": "Tests/CSV/simulation_1796051546532536989.csv",
+      "size": 1352896,
+      "sha256": "a2ff59a85a43aee98bbc43af1470629db3e5d906d060e43d5ed3dd8dc92b4516"
+    },
+    {
+      "path": "Tests/CSV/simulation_1796051896234843031.csv",
+      "size": 1352896,
+      "sha256": "a2ff59a85a43aee98bbc43af1470629db3e5d906d060e43d5ed3dd8dc92b4516"
+    },
+    {
+      "path": "Tests/CSV/simulation_1796052339469796845.csv",
+      "size": 242760,
+      "sha256": "ca28b2326719e14576c6e89101d4aba6aacb79f5063f6bd28ca8b0010f1eeaf2"
+    },
+    {
+      "path": "Tests/CSV/simulation_1796052395222745844.csv",
+      "size": 240858,
+      "sha256": "204db57dc37349f54ac3722be8aa345abf63c0226112c637e8f3027097cf2ae3"
+    },
+    {
+      "path": "Tests/CSV/simulation_1796052420622377528.csv",
+      "size": 242171,
+      "sha256": "07c4dd37703d6e1d371174ac3dd18202ce56e86aa1bb38dd89a2e61ad0a8c382"
+    },
+    {
+      "path": "Tests/CSV/simulation_1796052443273325575.csv",
+      "size": 242035,
+      "sha256": "c47f3b9a83a90e67e8cfa4b93316feb0c263b034857bd6b0866cc1fd9efd3450"
+    },
+    {
+      "path": "Tests/CSV/simulation_1796052759425021352.csv",
+      "size": 245537,
+      "sha256": "9151d1f1ac8aa01d9b635f9747babaac2fbf32764f9eecdd819409226a74020a"
+    },
+    {
+      "path": "Tests/CSV/simulation_1796052782390533973.csv",
+      "size": 252485,
+      "sha256": "e4b7ce0948eeea6a1e0aa4d381fd85a3861ba9e2f8974bb18894bf859b0c11f5"
+    },
+    {
+      "path": "Tests/CSV/simulation_1796052816245394981.csv",
+      "size": 248755,
+      "sha256": "14bb3211c6d018c368c4253e69cad5de2fa998776981cd978f25af7ebf407e88"
+    },
+    {
+      "path": "Tests/CSV/simulation_1796052840052589007.csv",
+      "size": 249421,
+      "sha256": "b4d2cd6a41ca8416bc9e2b82d2807d0d9b348ddad6331ad25c032fe89e37ec13"
+    },
+    {
+      "path": "Tests/CSV/simulation_1796052863040429176.csv",
+      "size": 246567,
+      "sha256": "42ee20cb9ddc0d8a9200543146b94da0f1b9158f7a9753ea0c657960022e4641"
+    },
+    {
+      "path": "Tests/CSV/simulation_1796052886026232304.csv",
+      "size": 247714,
+      "sha256": "219dd2f4814a548522b024a37dd9baed99fc340f65aadf2cb388b46a0eb26bb8"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_isolated_final/P1.csv",
+      "size": 709671,
+      "sha256": "0d4aaba3c941b6aff922e2dc5696f86883b75ce5c76d0df3fc84b391a84e6eec"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_isolated_final/P2.csv",
+      "size": 706361,
+      "sha256": "69a61586226708f4b4e24621a15178ac3036d905a2d8eb9c91c93e76924e8540"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_isolated_final/P3.csv",
+      "size": 558167,
+      "sha256": "807ce3489318bff026db91450664722335093956db66fa9ff01d0a08467c0c07"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_isolated_final/PI.csv",
+      "size": 642940,
+      "sha256": "111c7ba4e643fc244cd465a7dff443642ce6ff53246b217637cfd8f91067a82b"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_isolated_final/response.png",
+      "size": 121304,
+      "sha256": "5c0d00810795cf8dc121d1fff9941cda540c5c336b076a2f44beb17953aa5138"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_isolated_final/spectrum.png",
+      "size": 37722,
+      "sha256": "52b4ea7bccadbc7e1d8cc0438015d0d3be21c5a0c893c29d6132560521288d54"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_isolated_final/summary.json",
+      "size": 2636,
+      "sha256": "0d76c2e0d3f9f47233289606ad0a557c1adc0d4e44a92ddd8c065086cf03bff6"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_isolated_run2/P1.csv",
+      "size": 709671,
+      "sha256": "0d4aaba3c941b6aff922e2dc5696f86883b75ce5c76d0df3fc84b391a84e6eec"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_isolated_run2/P2.csv",
+      "size": 706361,
+      "sha256": "69a61586226708f4b4e24621a15178ac3036d905a2d8eb9c91c93e76924e8540"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_isolated_run2/P3.csv",
+      "size": 558167,
+      "sha256": "807ce3489318bff026db91450664722335093956db66fa9ff01d0a08467c0c07"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_isolated_run2/PI.csv",
+      "size": 642940,
+      "sha256": "111c7ba4e643fc244cd465a7dff443642ce6ff53246b217637cfd8f91067a82b"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_isolated_run3/P1.csv",
+      "size": 709671,
+      "sha256": "0d4aaba3c941b6aff922e2dc5696f86883b75ce5c76d0df3fc84b391a84e6eec"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_isolated_run3/P2.csv",
+      "size": 706361,
+      "sha256": "69a61586226708f4b4e24621a15178ac3036d905a2d8eb9c91c93e76924e8540"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_isolated_run3/P3.csv",
+      "size": 558167,
+      "sha256": "807ce3489318bff026db91450664722335093956db66fa9ff01d0a08467c0c07"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_isolated_run3/PI.csv",
+      "size": 642940,
+      "sha256": "111c7ba4e643fc244cd465a7dff443642ce6ff53246b217637cfd8f91067a82b"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_isolated_run3/response.png",
+      "size": 121304,
+      "sha256": "5c0d00810795cf8dc121d1fff9941cda540c5c336b076a2f44beb17953aa5138"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_isolated_run3/summary.json",
+      "size": 2636,
+      "sha256": "0d76c2e0d3f9f47233289606ad0a557c1adc0d4e44a92ddd8c065086cf03bff6"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_model.json",
+      "size": 5583,
+      "sha256": "dcf379f33a50e7920ad7ada7fc4922c9adbb8b1935bfdae5e8e4f517bd9b47f5"
+    },
+    {
+      "path": "Tests/Results/b45_31_7_model_final.json",
+      "size": 5583,
+      "sha256": "dcf379f33a50e7920ad7ada7fc4922c9adbb8b1935bfdae5e8e4f517bd9b47f5"
+    },
+    {
+      "path": "Tests/Results/b45_34_delay1/PI4.csv",
+      "size": 903885,
+      "sha256": "f0aa8baa017a7b0fef52bea271bb15b56c92b68f7f18ce127ed83e2686ab848d"
+    },
+    {
+      "path": "Tests/Results/b45_34_delay1/PI5.csv",
+      "size": 707786,
+      "sha256": "59fef0ef4f166edc2e563eda053888d8bb43680db98a68f8396372f08af3dc9a"
+    },
+    {
+      "path": "Tests/Results/b45_34_delay1/PI6.csv",
+      "size": 703268,
+      "sha256": "c10b7fca369686d710daf466def7b9667b95f42b4900d398a0556833889caf66"
+    },
+    {
+      "path": "Tests/Results/b45_34_delay1/PI7.csv",
+      "size": 704904,
+      "sha256": "33997b6a32bdb1cfbec9cf5a3f6bb3aabb76f45c4bbe619687f6c10d06e2c13a"
+    },
+    {
+      "path": "Tests/Results/b45_34_delay1/response.png",
+      "size": 550507,
+      "sha256": "b62e6b03c3e5f40cb01f29b73902f68370bcfd8d564045a294027c6299a0dda1"
+    },
+    {
+      "path": "Tests/Results/b45_34_delay1/spectrum.png",
+      "size": 41178,
+      "sha256": "6f88db97710d93a72e9fad0e842436f72d8c0f3180950bd1bed86d733445016c"
+    },
+    {
+      "path": "Tests/Results/b45_34_delay1/summary.json",
+      "size": 2734,
+      "sha256": "90a6852ec5f006db8bcc86108c7df035281364d7ec947f509cc9b0458d04fae7"
+    },
+    {
+      "path": "Tests/Results/b45_34_pi4_pi7/PI4.csv",
+      "size": 797887,
+      "sha256": "47397f3e3132bb724a8a8141cc4fa1e776f01b05df19bc96dc404f05ec84e910"
+    },
+    {
+      "path": "Tests/Results/b45_34_pi4_pi7/PI5.csv",
+      "size": 796260,
+      "sha256": "ebd3ae8ac311d2303dbb3195df1f93c7943219748b1700b75b950605717d196e"
+    },
+    {
+      "path": "Tests/Results/b45_34_pi4_pi7/PI6.csv",
+      "size": 795643,
+      "sha256": "f2ecfffc3d9b34e5f2f1d8a1e58f5588a9ed7d6af4d496b71632cef791d51464"
+    },
+    {
+      "path": "Tests/Results/b45_34_pi4_pi7/PI7.csv",
+      "size": 793844,
+      "sha256": "6869ea72abb7d61723f45d8fd05f61592720cc2c69d34d7f4340e18d3d39720c"
+    },
+    {
+      "path": "Tests/Results/b45_34_pi4_pi7/response.png",
+      "size": 62008,
+      "sha256": "a5e7f77ec77808655a265503b6dd4b8a662470e6cd19e4eb4fcadac136b327aa"
+    },
+    {
+      "path": "Tests/Results/b45_34_pi4_pi7/spectrum.png",
+      "size": 31446,
+      "sha256": "9f4d54c205877a26001b0a40cd20b0f5d9e2ab1487157d027b8ff96d82da2499"
+    },
+    {
+      "path": "Tests/Results/b45_34_pi4_pi7/summary.json",
+      "size": 2743,
+      "sha256": "c29b97e9e93524e4be7741a4052e00386a8a4af17c20b27eed571cf5f73dacd4"
+    },
+    {
+      "path": "Tests/Results/b45_34_stability.json",
+      "size": 2678,
+      "sha256": "6e903ca8c1e01d4d6c2748d42d77d3dabd021851390e7edaea0af2bf02217b51"
+    },
+    {
+      "path": "Tests/Results/b45_40_0ms/G02.csv",
+      "size": 2465309,
+      "sha256": "e8bdc568803c8045b237db25c5b7efb2587b077a03ed159c9d4d2b71e2da62bb"
+    },
+    {
+      "path": "Tests/Results/b45_40_0ms/G04.csv",
+      "size": 2462032,
+      "sha256": "da25795ba9a54e0eb047957a82757ca5816032bdb1fd59883661639dbd7f3372"
+    },
+    {
+      "path": "Tests/Results/b45_40_0ms/G05.csv",
+      "size": 2465841,
+      "sha256": "8e6ce2764c0c39e057e53e2cbaf8c50f8bea1544b8c97b540344291f65d20a99"
+    },
+    {
+      "path": "Tests/Results/b45_40_0ms/G075.csv",
+      "size": 2463073,
+      "sha256": "175a5a047e1d73b1b98d806753d0c81df04dd0cfc87bcef5b4a39d61333ed08b"
+    },
+    {
+      "path": "Tests/Results/b45_40_0ms/G10.csv",
+      "size": 2462968,
+      "sha256": "44a9adb87a1077032181e4ed6ce92ec19051ede8cbb4f7841d512a42f8ecf41b"
+    },
+    {
+      "path": "Tests/Results/b45_40_0ms/G15.csv",
+      "size": 2461139,
+      "sha256": "6060f5c44ab2ae0b0634c064de21dcab7514c40ef89a5f448d1d9c9f6911c6e7"
+    },
+    {
+      "path": "Tests/Results/b45_40_0ms/response.png",
+      "size": 75304,
+      "sha256": "a4a625d5e7d75de5ff50877b26344c49b3f7832a9241336f5e74fe2338fb806c"
+    },
+    {
+      "path": "Tests/Results/b45_40_0ms/spectrum.png",
+      "size": 36936,
+      "sha256": "3975f9f92d88dce9623f32b5154498239d7736c4f4a4020ab520dafca5234b51"
+    },
+    {
+      "path": "Tests/Results/b45_40_0ms/summary.json",
+      "size": 4197,
+      "sha256": "7fa8fcc9bd0f0b3653193f5debf4b91bb3910610991f03204d4a8633b2137b68"
+    },
+    {
+      "path": "Tests/Results/b45_40_10ms/G02.csv",
+      "size": 2463184,
+      "sha256": "09c78ecc913ef6ac01d2dc9ad774b0881ae38ef38566f20a5df214677ffdda20"
+    },
+    {
+      "path": "Tests/Results/b45_40_10ms/G04.csv",
+      "size": 2460927,
+      "sha256": "d971135690af62487781cb181885c163f4bbdc703144013a1e5426c702d5d0d0"
+    },
+    {
+      "path": "Tests/Results/b45_40_10ms/G05.csv",
+      "size": 2464131,
+      "sha256": "3666603d538921d6334a5f14d84504d339db063d7f66429a297d148a330a1edb"
+    },
+    {
+      "path": "Tests/Results/b45_40_10ms/G075.csv",
+      "size": 2341164,
+      "sha256": "dbe87359c5c68b7896bc1d3b8b6de613b9c6b19f434baf9ba511d49bec45217e"
+    },
+    {
+      "path": "Tests/Results/b45_40_10ms/G10.csv",
+      "size": 2090126,
+      "sha256": "837cb57ed7fe9a988f11ac62f17ad3fa628441ee55226b471829457b8ec1f30c"
+    },
+    {
+      "path": "Tests/Results/b45_40_10ms/G15.csv",
+      "size": 1999237,
+      "sha256": "863e78f64a0b10eb708debb248d2b9055590cfb0e612474320d2924f58ea9f3b"
+    },
+    {
+      "path": "Tests/Results/b45_40_10ms/response.png",
+      "size": 591792,
+      "sha256": "96fcc2e57aaa894cc15266d70d00ad506b6595d1b52742e2e780bdba80c3143a"
+    },
+    {
+      "path": "Tests/Results/b45_40_10ms/spectrum.png",
+      "size": 45786,
+      "sha256": "482087e9d611bd9c0e8b0f40ea76477433cb42e9fb4f2810484a02e6c69c71f2"
+    },
+    {
+      "path": "Tests/Results/b45_40_10ms/summary.json",
+      "size": 4173,
+      "sha256": "e1943cdcb0cf3e2e0af5a38410590798b3fb7f1e819458f4b3775633c8be22ac"
+    },
+    {
+      "path": "Tests/Results/b45_40_5ms/G02.csv",
+      "size": 2464821,
+      "sha256": "9bc66ba7ee2345199a2142f686c872117f1c8713a181422c1544f1cde0bba13f"
+    },
+    {
+      "path": "Tests/Results/b45_40_5ms/G04.csv",
+      "size": 2461414,
+      "sha256": "3750d08fbdc46c3fc27e4d3a6548fe26a91372e2f9b27a1cec0d69e891e9c555"
+    },
+    {
+      "path": "Tests/Results/b45_40_5ms/G05.csv",
+      "size": 2465512,
+      "sha256": "b7b091ce94554804ac08d3161c2e01d8c4102d231d40e37040b822ab54fba23f"
+    },
+    {
+      "path": "Tests/Results/b45_40_5ms/G075.csv",
+      "size": 2461532,
+      "sha256": "5f625a903f507e428fa64dc225415ff37f801cbebef6cd2f43ec2488c893fedc"
+    },
+    {
+      "path": "Tests/Results/b45_40_5ms/G10.csv",
+      "size": 2460226,
+      "sha256": "6d2471c501a3589d8421fc83536cda0624ace2d78c1b49d06fff56b84347bf73"
+    },
+    {
+      "path": "Tests/Results/b45_40_5ms/G15.csv",
+      "size": 2067015,
+      "sha256": "7f8419e01193fe999ce3f69104608a2160b42d265e67cddb82739b37afb0694b"
+    },
+    {
+      "path": "Tests/Results/b45_40_5ms/response.png",
+      "size": 168373,
+      "sha256": "e823729b97f838b78863b88bdfc1695fcd9dfd2514da5d469758486ccd654c9b"
+    },
+    {
+      "path": "Tests/Results/b45_40_5ms/spectrum.png",
+      "size": 38729,
+      "sha256": "56bd5aae223f30212099eee8a253eebffdaf50e352d0016fce9fac8317d63ec9"
+    },
+    {
+      "path": "Tests/Results/b45_40_5ms/summary.json",
+      "size": 4228,
+      "sha256": "33c953c29146a6a4130da6464998a456700afcf4925c4da5eaee5b131b2db3f6"
+    },
+    {
+      "path": "Tests/Results/b45_40_comparison.csv",
+      "size": 3793,
+      "sha256": "d3c032a724621ba291dbe1bec32c83ae5ed6508b6379def2fd788e1b0dac24f9"
+    },
+    {
+      "path": "Tests/Results/b45_40_pi9.yaml",
+      "size": 977,
+      "sha256": "9f5b689d57b7120fee9f29266e7c245eda2e990d3a48f43fc4f0c4ea24f0542f"
+    },
+    {
+      "path": "Tests/Results/b45_40_stability.json",
+      "size": 5278,
+      "sha256": "bd51dd74525d97d3988d170d7c80104c7eddfde924f3fc4e565f3db28b0196b2"
+    },
+    {
+      "path": "Tests/Results/dashboard_evaluation.md",
+      "size": 4647,
+      "sha256": "ed82345c7f45b84ffedb6a3c62c4052a4cb6f077885a58a2c2e5e142dc3aa622"
+    },
+    {
+      "path": "Tests/Unit/test_batch_automation.py",
+      "size": 5946,
+      "sha256": "748f3526f2d2e67f93250c15964bd2d944eb7da96b17700e29c1e3287bb8d931"
+    },
+    {
+      "path": "Tests/Unit/test_bridge_topic_timing.py",
+      "size": 1323,
+      "sha256": "a3b84a0e8854f9661d8504dff299b8dfa776122d8ef8f243f474224e6ccebd61"
+    },
+    {
+      "path": "Tests/Unit/test_connection_test.py",
+      "size": 1980,
+      "sha256": "64a613f5582c73ee6414522c134db90a938045cf1b09368e2e76ce99e91e9400"
+    },
+    {
+      "path": "Tests/Unit/test_isolated_motor_experiment.py",
+      "size": 5426,
+      "sha256": "7ed9741ce156982b2a82a84add0e298abb17a82167fb6454ab139102a4b095a6"
+    },
+    {
+      "path": "Tests/Unit/test_master_demo_core.py",
+      "size": 2537,
+      "sha256": "ea1f4ceb723152b5056878b083fc412810f4d3ab9c5a5a649e74a5d42d2714dc"
+    },
+    {
+      "path": "Tests/Unit/test_serial_monitor.py",
+      "size": 4162,
+      "sha256": "d8e1e399ce0d91d7892ebd5214f8b0c0de4d6175c3699c01ccc1683b5569a562"
+    },
+    {
+      "path": "Tests/Unit/test_trajectory_suite.py",
+      "size": 2786,
+      "sha256": "51218ab272bc52aaa399814c023124bfb1292a770096f6c82a1cebfc6e82d2a7"
+    },
+    {
+      "path": "Tests/Unit/test_viewer_snapshot.py",
+      "size": 2020,
+      "sha256": "c6380a9387f5af82fb0f58442ea8ab4d2574935e67d2626e4904c32d4fc33f33"
+    },
+    {
+      "path": "VERSION",
+      "size": 12,
+      "sha256": "480324a80ef5c91b920c69e824b559e24f404fde6889c5d4227f6627cf10f437"
+    }
+  ],
+  "source_inventory_bytes_excluding_skipped_dirs": 102069513,
+  "inventory_category_counts": {
+    "development required": 2,
+    "unknown": 1,
+    "documentation": 46,
+    "runtime required": 29,
+    "generated artifact": 151,
+    "build/runtime required": 56,
+    "test required": 39,
+    "historical data": 77
+  },
+  "duplicates_in_release": [
+    [
+      "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/agv_mujoco_bridge/__init__.py",
+      "Program/ROS2/ros2_ws/src/agv_mujoco_bridge/resource/agv_mujoco_bridge",
+      "Program/ROS2/ros2_ws/src/agv_trajectory/agv_trajectory/__init__.py",
+      "Program/ROS2/ros2_ws/src/agv_trajectory/resource/agv_trajectory"
+    ],
+    [
+      "Tests/CSV/simulation_1796051546532536989.csv",
+      "Tests/CSV/simulation_1796051896234843031.csv"
+    ],
+    [
+      "Tests/Results/b45_31_7_isolated_final/P1.csv",
+      "Tests/Results/b45_31_7_isolated_run2/P1.csv",
+      "Tests/Results/b45_31_7_isolated_run3/P1.csv"
+    ],
+    [
+      "Tests/Results/b45_31_7_isolated_final/P2.csv",
+      "Tests/Results/b45_31_7_isolated_run2/P2.csv",
+      "Tests/Results/b45_31_7_isolated_run3/P2.csv"
+    ],
+    [
+      "Tests/Results/b45_31_7_isolated_final/P3.csv",
+      "Tests/Results/b45_31_7_isolated_run2/P3.csv",
+      "Tests/Results/b45_31_7_isolated_run3/P3.csv"
+    ],
+    [
+      "Tests/Results/b45_31_7_isolated_final/PI.csv",
+      "Tests/Results/b45_31_7_isolated_run2/PI.csv",
+      "Tests/Results/b45_31_7_isolated_run3/PI.csv"
+    ],
+    [
+      "Tests/Results/b45_31_7_isolated_final/response.png",
+      "Tests/Results/b45_31_7_isolated_run3/response.png"
+    ],
+    [
+      "Tests/Results/b45_31_7_isolated_final/summary.json",
+      "Tests/Results/b45_31_7_isolated_run3/summary.json"
+    ],
+    [
+      "Tests/Results/b45_31_7_model.json",
+      "Tests/Results/b45_31_7_model_final.json"
+    ]
+  ],
+  "inventory_note": "Excluded directories and rollback archives are retained on disk and not enumerated; see exclusions in package_rc.py.",
+  "extracted_verification": "Release/verify_extract_rc1",
+  "baseline_backup_uncompressed_bytes": 94723258,
+  "same_baseline_paths_current_bytes": 94244568,
+  "baseline_backup_file_count": 244
+}

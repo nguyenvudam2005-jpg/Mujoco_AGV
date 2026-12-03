@@ -1,0 +1,17 @@
+# Simulation-only PI experiment 3; not yet tested or validated for physical motors.
+# Model motor gear=1 and ctrl/force limits +/-1 N m; use 20% for initial tests.
+# kp=0.15, ki=0.05, kd=0. Integral limits are output contribution in N m.
+# max_dt_s=0.05 s is five nominal 100 Hz periods; stale samples stop the PID.
+# max_setpoint_rad_s comes from agv_description/config/robot.yaml.
+# Limits must also be checked against the actual compiled torque actuator.
+motor_controller:
+  control_rate: 100.0
+  command_timeout: 0.5
+  encoder_timeout: 0.1
+  diagnostic_rate: 10.0
+  wheel_joint_names: [wheel_fl_joint, wheel_fr_joint, wheel_rl_joint, wheel_rr_joint]
+wheel_pid:
+  FL: {kp: 0.15, ki: 0.05, kd: 0.0, torque_min: -0.2, torque_max: 0.2, integral_min: -0.2, integral_max: 0.2, derivative_filter: 0.0, max_dt_s: 0.05}
+  FR: {kp: 0.15, ki: 0.05, kd: 0.0, torque_min: -0.2, torque_max: 0.2, integral_min: -0.2, integral_max: 0.2, derivative_filter: 0.0, max_dt_s: 0.05}
+  RL: {kp: 0.15, ki: 0.05, kd: 0.0, torque_min: -0.2, torque_max: 0.2, integral_min: -0.2, integral_max: 0.2, derivative_filter: 0.0, max_dt_s: 0.05}
+  RR: {kp: 0.15, ki: 0.05, kd: 0.0, torque_min: -0.2, torque_max: 0.2, integral_min: -0.2, integral_max: 0.2, derivative_filter: 0.0, max_dt_s: 0.05}

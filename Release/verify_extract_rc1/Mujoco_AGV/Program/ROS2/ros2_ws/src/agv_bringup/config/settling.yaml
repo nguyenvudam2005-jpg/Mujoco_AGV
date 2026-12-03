@@ -1,0 +1,7 @@
+# ASSUMED simulation thresholds, requiring validation against real motion data.
+agv_control_center:
+  ros__parameters:
+    settle_linear_m_s: 0.02
+    settle_yaw_rate_rad_s: 0.03
+    settle_wheel_rad_s: 0.3
+    settle_dwell_sim_s: 0.5
